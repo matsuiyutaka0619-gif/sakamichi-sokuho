@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:56:59.992Z",
+  "updatedAt": "2026-11-28T20:12:51.436Z",
   "sources": [
     {
       "source": "日刊スポーツ 芸能",
@@ -95,9 +95,8 @@
     },
     {
       "source": "WWSチャンネル",
-      "count": 0,
-      "ok": false,
-      "error": "fetch failed"
+      "count": 50,
+      "ok": true
     },
     {
       "source": "Edge Line",
