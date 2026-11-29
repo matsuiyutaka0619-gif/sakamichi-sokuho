@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-11-28T20:12:51.435Z",
+  "updatedAt": "2026-11-29T07:36:23.493Z",
   "articles": [
+    {
+      "id": "f73d2faf114e0c4c",
+      "title": "日曜トライアル 第53回 菅井友香、31歳の誕生日に寄せて――欅坂46・櫻坂46のキャプテンを務め、俳優の道へ 喜びも苦労も“表現する力”に変えてきた彼女が、20代最後の夏に語っていた30代への思い",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/sunday_trial-53/",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "summary": "11月29日に31歳の誕生日を迎えた俳優・菅井友香。30歳を目前にした2025年7月掲載のインタビューでは、自身が世間から抱かれているイメージについて意外な本音を明かすとともに、これからの俳優人生への思いを語っていた。欅坂46・櫻坂46のキャプテンとして過ごした日々、幼い頃から親しんできた乗馬、バラエティ番組のMC、そして自身のイメージとは異なる役柄への挑戦",
+      "groups": [
+        "櫻坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "菅井友香",
+          "group": "櫻坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "b778c5bcce7bd53f",
+      "title": "阪口珠美×武藤潤がW主演！「恋する前に結婚」累計100万部の漫画がショートドラマに",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/web/684419.html",
+      "publishedAt": "2026-11-28T21:00:11.000Z",
+      "summary": "阪口珠美と、ダンスボーカルグループ「原因は自分にある。」の武藤潤が、ショートドラマ『結婚しましょう、恋する前に』でW主演を務める。累計発行部数100万部を突破した宮園いづみの同名漫画が原作で、2027年1月に配信開始予定。全37話を予定している。阪口が演じる水無瀬夏来は ... The post 阪口珠美×武藤潤がW主演！「恋する前に結婚」累計100万部の漫",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "阪口珠美",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
     {
       "id": "a556b18357b44ca3",
       "title": "中村麗乃 以前より身長が伸びた！？『Ｅｎｄｌｅｓｓ ＳＨＯＣＫ Memories』出演へ「嬉しい！」",
@@ -92,8 +136,8 @@
     {
       "id": "cbf020f8e9e72620",
       "title": "“父は德永英明”レイニ「仕事の話もあまりしないです」親子ならではの関係性を告白",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261127-5424346/",
       "publishedAt": "2026-11-27T11:00:00.000Z",
       "summary": "グランジ・遠山大輔、潮紗理菜がパーソナリティをつとめるTOKYO FMの生放送ラジオ番組「ＪＡ全農 COUNTDOWN JAPAN」（毎週土曜 13:00～13:53）。11月21日（土）は、新潟県の新潟ふるさと村・特設ステージから公開生放送でお届け！ ゲストには、歌手・俳優のレイニさんが登場！ これまでの経歴や、自身初のアニメタイアップとなったシングル「ま",
@@ -251,28 +295,6 @@
         },
         {
           "name": "鈴木佑捺",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "7b74104374c76c5f",
-      "title": "乃木坂46川崎桜、地上波ドラマ初出演で主演 村上佳菜子、無良崇人、樋口新葉らフィギュアスケーターと共演",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261125-5401121/",
-      "publishedAt": "2026-11-24T23:00:00.000Z",
-      "summary": "乃木坂46の川崎桜(※崎は「立つ崎」)が、フジテレビの4夜連続ドラマ『フレンチ オン アイス～聖夜のLevel4～』(12月21日～24日24:15～24:25 ※関東地区ほか)で主演を務めることが25日、発表された。川崎にとって、地上波ドラマ初出演にして主演となる。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "川﨑桜",
           "group": "乃木坂46",
           "status": "active"
         }
