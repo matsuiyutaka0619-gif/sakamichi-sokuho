@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-11-29T20:38:08.248Z",
+  "updatedAt": "2026-11-30T08:34:31.274Z",
   "articles": [
+    {
+      "id": "0c86b56faa28fc52",
+      "title": "乃木坂46中西アルノ＆ゴスペラーズ黒沢薫、ゲストと即興セッション！5人で「怪獣の花唄」を披露",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/music2/684763.html",
+      "publishedAt": "2026-11-30T03:00:07.000Z",
+      "summary": "ゴスペラーズの黒沢薫と乃木坂46の中西アルノがMCを務める音楽番組『Spicy Sessions』のライブイベントが10月20日、東京・TACHIKAWA STAGE GARDENで開催された。2回目となる今回は会場の規模を拡大し、昼夜2公演のチケットが完売。昼公演には ... The post 乃木坂46中西アルノ＆ゴスペラーズ黒沢薫、ゲストと即興セッショ",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "中西アルノ",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "2b205990ab6db8fa",
+      "title": "白石麻衣、カメラ目線でほほ笑みモーニング テラス席で秋を満喫",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/11/post-2598645.html",
+      "publishedAt": "2026-11-30T02:30:29.000Z",
+      "summary": "白石麻衣が11月29日、自身のInstagramに「モーニング」とつづり、テラス席で朝食を楽しむ様子を公開した。 白石は髪を後ろでひとつにまとめ、ブラウンのニットにベージュのコートを肩掛け。淡い色のサングラスをかけた",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "白石麻衣",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
     {
       "id": "4d4601e74d3cb281",
       "title": "乃木坂46最新アンダー楽曲「編集」MV公開、伊藤理々杏×岩本蓮加が後輩たちに温かい眼差しを送る",
@@ -51,28 +95,6 @@
       ]
     },
     {
-      "id": "a6d9d302bbe9c27c",
-      "title": "『豊臣兄弟！』秀次の乱はまさかの結末に “ホームドラマ”として描いた豊臣家の愛憎",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/11/post-2597423.html",
-      "publishedAt": "2026-11-29T11:45:25.000Z",
-      "summary": "NHK大河ドラマ『豊臣兄弟！』第46回「秀次の乱」は、本作の“ホームドラマ”としての側面を秀次（山田涼介）、そしてあさひ（倉沢杏菜）を軸に描いていく“豊臣ファミリー”回だ。 茶々（井上和）が秀吉（池松壮亮）の世継ぎ・",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "井上和",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "9eb5741a1b8db021",
       "title": "「会いたかったんだよ」友人との食事会で約18年越しに再会した元アイドルとは――元乃木坂46新内眞衣、デビュー前に参加したモデルオーディションを隣同士で受けていた事実に驚き",
       "sourceName": "マイナビニュース エンタメ",
@@ -97,8 +119,8 @@
     {
       "id": "f73d2faf114e0c4c",
       "title": "日曜トライアル 第53回 菅井友香、31歳の誕生日に寄せて――欅坂46・櫻坂46のキャプテンを務め、俳優の道へ 喜びも苦労も“表現する力”に変えてきた彼女が、20代最後の夏に語っていた30代への思い",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/sunday_trial-53/",
       "publishedAt": "2026-11-29T00:00:00.000Z",
       "summary": "11月29日に31歳の誕生日を迎えた俳優・菅井友香。30歳を目前にした2025年7月掲載のインタビューでは、自身が世間から抱かれているイメージについて意外な本音を明かすとともに、これからの俳優人生への思いを語っていた。欅坂46・櫻坂46のキャプテンとして過ごした日々、幼い頃から親しんできた乗馬、バラエティ番組のMC、そして自身のイメージとは異なる役柄への挑戦",
@@ -112,28 +134,6 @@
         {
           "name": "菅井友香",
           "group": "櫻坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "b778c5bcce7bd53f",
-      "title": "阪口珠美×武藤潤がW主演！「恋する前に結婚」累計100万部の漫画がショートドラマに",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/web/684419.html",
-      "publishedAt": "2026-11-28T21:00:11.000Z",
-      "summary": "阪口珠美と、ダンスボーカルグループ「原因は自分にある。」の武藤潤が、ショートドラマ『結婚しましょう、恋する前に』でW主演を務める。累計発行部数100万部を突破した宮園いづみの同名漫画が原作で、2027年1月に配信開始予定。全37話を予定している。阪口が演じる水無瀬夏来は ... The post 阪口珠美×武藤潤がW主演！「恋する前に結婚」累計100万部の漫",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "阪口珠美",
-          "group": "乃木坂46",
           "status": "og"
         }
       ]
@@ -163,8 +163,8 @@
     {
       "id": "5fa758b95608cf99",
       "title": "「自分もそこに行く人だったかもしれない」トー横の若者たちを遠い存在にしない…齋藤飛鳥が語るドキュメンタリーの意義",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261128-5417294/",
       "publishedAt": "2026-11-28T09:00:00.000Z",
       "summary": "俳優・モデルの齋藤飛鳥が、フジテレビのドキュメンタリー番組『ザ・ノンフィクション』のナレーションに初挑戦した。担当したのは、29日(13:40～ ※関東ローカル、通常と放送時間が異なる)に放送される「27歳 きょうも崖っぷち～駆け込み寺 守りたい灯り～」。新宿・歌舞伎町で人々の居場所を守ろうと奮闘する27歳の女性を追った作品だ。",
