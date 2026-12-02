@@ -1,25 +1,234 @@
 {
-  "updatedAt": "2026-12-01T02:22:52.913Z",
+  "updatedAt": "2026-12-02T02:49:18.514Z",
   "articles": [
     {
-      "id": "b2987a82b3805ef4",
-      "title": "ヒコロヒー、コンパで奇行も“男性陣の評価”に困惑 齊藤京子はドン引き「無自覚女イヤだ」",
-      "sourceName": "Sirabee",
-      "sourceUrl": "https://sirabee.com/feed/",
-      "articleUrl": "https://sirabee.com/2026/12/01/20163602846/",
-      "publishedAt": "2026-12-01T01:45:00.000Z",
-      "summary": "11月30日深夜放送『キョコロヒー』（テレビ朝日系）で、女性芸人・カーネーションの吉田結衣とヒコロヒーが参加したコンパ・合コンでの裏話を披露。衝撃事実が判明し、ヒコロヒーを戸惑わせる一幕があった。 ■同期芸人はブチギレ …",
+      "id": "8b675ba45737e317",
+      "title": "乃木坂46賀喜遥香「顔面が美人すぎ！」新曲「君ロス」MVのサムネイルに映る井上和を絶賛！MV撮影裏話も",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261202-5460362/",
+      "publishedAt": "2026-12-01T21:00:00.000Z",
+      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。11月19日（木）の放送では、12月2日（水）リリースのシングル「君ロス」のミュージックビデオ（以下、MV）について語りました。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "井上和",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "34683ed0721c2f66",
+      "title": "日向坂46、19thシングルフォーメーション分析 大野愛実 二度目のセンター、五期生の台頭と選抜制の好循環",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2600565.html",
+      "publishedAt": "2026-12-01T20:50:09.000Z",
+      "summary": "日向坂46の19thシングル表題曲「アーカイブ」で大野愛実が2度目のセンター、松尾桜が初のフロント入りを果たした。五期生の台頭やセンター経験者の存在、選抜制による好循環から、2027年の日向坂46を展望する。",
       "groups": [
         "日向坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "大野愛実",
+          "group": "日向坂46",
+          "status": "active"
+        },
+        {
+          "name": "松尾桜",
+          "group": "日向坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "f2fcf00bd183d73c",
+      "title": "松本穂香＆白石麻衣、ドラマ初共演でリーガルコメディー 優柔不断な弁護士と白黒つけたい元弁護士の凸凹バディ",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261202-5456317/",
+      "publishedAt": "2026-12-01T20:00:00.000Z",
+      "summary": "俳優の松本穂香が、フジテレビ系ドラマ『あいまい弁護士 相原舞』(2027年1月13日スタート、毎週水曜22:00～)で主演を務めることが2日、明らかになった。同局の連続ドラマで単独主演を務めるのは初めてで、ドラマ初共演となる白石麻衣と正反対の性格のバディを結成する。",
+      "groups": [
+        "乃木坂46"
       ],
       "statuses": [
         "og"
       ],
       "memberMatches": [
         {
-          "name": "齊藤京子",
-          "group": "日向坂46",
+          "name": "白石麻衣",
+          "group": "乃木坂46",
           "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "44411d3b3d9817c4",
+      "title": "相楽伊織がキャバ嬢に！きらびやかなホルターネックドレス姿披露！",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/sns/683744.html",
+      "publishedAt": "2026-12-01T13:45:19.000Z",
+      "summary": "タレントで元乃木坂46の相楽伊織が11月24日までに自身のInstagramを更新した。相楽伊織はネイビーのホルターネックミニドレスを着用し、美しい肩のラインが際立つ華やかなドレス姿を披露し、「テレ東ドラマ「ライフトレード」毎週(木)24:30から放送中」とコメントを寄 ... The post 相楽伊織がキャバ嬢に！きらびやかなホルターネックドレス姿披露！",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "相楽伊織",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "582790a74c350872",
+      "title": "乃木坂46・6期生が突然恋に落ちる瞬間を表現、鈴木佑捺センターの「一度好きになった人」MV公開",
+      "sourceName": "Bezzy",
+      "sourceUrl": "https://bezzy.jp/feed/",
+      "articleUrl": "https://bezzy.jp/2026/12/95851/",
+      "publishedAt": "2026-12-01T12:30:00.000Z",
+      "summary": "明日12月2日(水)にリリースされる乃木坂46の43rdシングルから6期生曲「一度好きになった人」のMusic Videoが公開された。 5期生・井上和がセンターの表題曲「君ロス」とともにシングル全形態に収録される「一度好きになった人」で、センターを務めるのは鈴木佑捺。今回のシングルには伊藤理々杏＆岩本蓮加がWセンターを務めるアンダーメンバー楽曲「編集」、賀",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "伊藤理々杏",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "岩本蓮加",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "遠藤さくら",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "井上和",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "小川彩",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "川端晃菜",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "鈴木佑捺",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "増田三莉音",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "森平麗心",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "71ab08d0dd3fa1d3",
+      "title": "乃木坂46賀喜遥香「8年間ずっと長かったんだよ」約25cmカット＆髪色チェンジを語る",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261201-5457184/",
+      "publishedAt": "2026-12-01T11:50:00.000Z",
+      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。11月19日（木）の放送では、髪を切り、髪色も変えてから初めての授業となった遥香先生が、この日は生放送教室に登場しました！",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "d02bfe6329dcf8a3",
+      "title": "「あ、この子、受かるだろうな…」乃木坂46オーディションに参加した当時、新内眞衣の印象に残った“同期”メンバーとは",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261201-5414101/",
+      "publishedAt": "2026-12-01T11:00:00.000Z",
+      "summary": "元乃木坂46の新内眞衣が、11月24日に配信されたニッポン放送のポッドキャスト番組『新内眞衣のまいどあり』で、乃木坂46のオーディションを受けた際のエピソードを明かした。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "新内眞衣",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "d7efa4e20e8e890a",
+      "title": "『南田南弁護士は天才肌』久保史緒里の“王子様ぶり”に反響「湊人以上にメロついた」 南の母親の正体も判明",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261201-5453672/",
+      "publishedAt": "2026-12-01T03:34:05.000Z",
+      "summary": "自閉スペクトラム症の新人弁護士・南田南(芦田愛菜)が、独自の視点とひらめきで数々の難題に挑む、カンテレ・フジテレビ系ドラマ『南田南弁護士は天才肌』(毎週月曜22:00～ ※TVer・FODで配信)の第7話が11月30日に放送され、SNSでは「湊人以上にメロついた」「何回も泣かせてくる今回、最高だった」などのコメントが上がっている。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "久保史緒里",
+          "group": "乃木坂46",
+          "status": "active"
         }
       ]
     },
@@ -41,34 +250,6 @@
         {
           "name": "与田祐希",
           "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "9697d23c56150bc3",
-      "title": "SixTONES ジェシー、長濱ねる、板谷由夏ら集結 『ハボウの轍』ポスタービジュアル公開",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2599020.html",
-      "publishedAt": "2026-11-30T22:00:48.000Z",
-      "summary": "フジテレビ系にて、2027年1月12日より放送がスタートするジェシー（SixTONES）主演『ハボウの轍 公安調査官・テロを防ぐ公務員』の主要キャスト6名が集結するポスタービジュアルが公開された。",
-      "groups": [
-        "日向坂46",
-        "櫻坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "長濱ねる",
-          "group": "日向坂46",
-          "status": "og"
-        },
-        {
-          "name": "長濱ねる",
-          "group": "櫻坂46",
           "status": "og"
         }
       ]
@@ -98,8 +279,8 @@
     {
       "id": "899bfad5d45b6420",
       "title": "日向坂46藤嶌果歩「トリュフでテンション上がるのって子どもですか？」松尾桜と「氣志團万博2026」の豪華ケータリング話で大盛り上がり！",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261130-5449219/",
       "publishedAt": "2026-11-30T12:50:00.000Z",
       "summary": "日向坂46の髙橋未来虹、藤嶌果歩、山下葉留花、松尾桜が週替わりでパーソナリティを務めるTOKYO FMのラジオ番組「ローソン presents 日向坂46のほっとひといき！」（毎週金曜 11:30～11:55）。この番組は、ランチ前に「ほっ」とするような“癒やし”の時間をお届けすることを目指していますが、たまに（？）脱線してしまう番組です。11月20日（金）",
@@ -133,28 +314,6 @@
       ]
     },
     {
-      "id": "0c86b56faa28fc52",
-      "title": "乃木坂46中西アルノ＆ゴスペラーズ黒沢薫、ゲストと即興セッション！5人で「怪獣の花唄」を披露",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/music2/684763.html",
-      "publishedAt": "2026-11-30T03:00:07.000Z",
-      "summary": "ゴスペラーズの黒沢薫と乃木坂46の中西アルノがMCを務める音楽番組『Spicy Sessions』のライブイベントが10月20日、東京・TACHIKAWA STAGE GARDENで開催された。2回目となる今回は会場の規模を拡大し、昼夜2公演のチケットが完売。昼公演には ... The post 乃木坂46中西アルノ＆ゴスペラーズ黒沢薫、ゲストと即興セッショ",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "中西アルノ",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "4d4601e74d3cb281",
       "title": "乃木坂46最新アンダー楽曲「編集」MV公開、伊藤理々杏×岩本蓮加が後輩たちに温かい眼差しを送る",
       "sourceName": "Bezzy",
@@ -178,28 +337,6 @@
           "name": "岩本蓮加",
           "group": "乃木坂46",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "b2f660f4a2028d89",
-      "title": "与田祐希『第46回ジャパンカップ』ロンジンのイベント会場に来場！今年の漢字は「縁」",
-      "sourceName": "Edge Line",
-      "sourceUrl": "https://www.edgeline-tokyo.com/feed",
-      "articleUrl": "https://www.edgeline-tokyo.com/sports/209389",
-      "publishedAt": "2026-11-29T12:52:24.000Z",
-      "summary": "タレントでモデル・与田祐希が11月29日に東京・府中の東京競馬場で開催された国際GⅠレース『ロンジン賞 第46回ジャパンカップ』に来場した。 東京競馬場2,400メートルの芝コースで行われる3歳以上の競走馬を対象とし...",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "与田祐希",
-          "group": "乃木坂46",
-          "status": "og"
         }
       ]
     },
@@ -308,50 +445,6 @@
       "memberMatches": [
         {
           "name": "梅澤美波",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "1c63b597682cbb65",
-      "title": "「好きじゃないけど…」勤め先のエース弁護士から突然のプロポーズ――阪口珠美、ショートドラマ『結婚しましょう、恋する前に』で“げんじぶ”武藤潤とW主演",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261125-5407100/",
-      "publishedAt": "2026-11-25T11:00:00.000Z",
-      "summary": "元乃木坂46の阪口珠美とダンスボーカルグループ・原因は自分にある。の武藤潤が、2027年1月配信開始予定のショートドラマ『結婚しましょう、恋する前に』(全37話)でW主演を務めることが決定した。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "阪口珠美",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "22a1878a4d185b8a",
-      "title": "秋元真夏、バラエティ番組で共演した八村倫太郎の印象を語る「いつも肩をぶん回してバラエティに飛び込んできてくださる」「常に盛り上げ隊長」 ショートドラマ『0番ホームの掲示板』スペシャルイベント",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261125-5407294/",
-      "publishedAt": "2026-11-25T10:56:44.000Z",
-      "summary": "8月3日より配信中のショートドラマ作品『0番ホームの掲示板』のスペシャルイベント『STUDIO sauce presents 『0番ホームの掲示板』SPECIAL EVENT ―0番ホームへの招待状―』が行われ、桐谷健太、八村倫太郎(WATWING)、秋元真夏、角谷進之介が登壇した。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "秋元真夏",
           "group": "乃木坂46",
           "status": "og"
         }
@@ -1300,33 +1393,6 @@
         {
           "name": "正源司陽子",
           "group": "日向坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "ab4403c7641d55ec",
-      "title": "櫻坂46の静かな強さを表現した『愛MUST BE』ジャケット公開、BACKSセンターは小田倉麗奈に",
-      "sourceName": "Bezzy",
-      "sourceUrl": "https://bezzy.jp/feed/",
-      "articleUrl": "https://bezzy.jp/2026/09/92468/",
-      "publishedAt": "2026-09-22T06:45:00.000Z",
-      "summary": "10月14日(水)に発売される櫻坂46の16thシングル『愛MUST BE』のジャケットアートワークが公開された。 “道中”をコンセプトに掲げる本作のジャケットでは、アートディレクションを上田マルコが担当。現代的で無機質な路面や建築物を背景に、静かな強さをまとい歩むメンバーの姿が表現されている。 そのスタイリングはモノトーンを基調としたシンプルな世界観で、ア",
-      "groups": [
-        "櫻坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "小田倉麗奈",
-          "group": "櫻坂46",
-          "status": "active"
-        },
-        {
-          "name": "谷口愛季",
-          "group": "櫻坂46",
           "status": "active"
         }
       ]
