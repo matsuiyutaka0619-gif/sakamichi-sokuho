@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-04T07:59:25.938Z",
+  "updatedAt": "2026-12-04T20:56:06.530Z",
   "articles": [
+    {
+      "id": "1e6ee05d55dd1b56",
+      "title": "元櫻坂46渡辺梨加、第１子男児を出産「毎日可愛くて、愛おしくて」３月に一般男性と結婚",
+      "sourceName": "日刊スポーツ 芸能",
+      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612040001850.html",
+      "publishedAt": "2026-12-04T12:37:11.000Z",
+      "summary": "元櫻坂46の渡辺梨加（31）が4、自身のインスタグラムを更新。第1子男児を出産したことを発表した。 渡辺は「先日、第一子となる男の子を出産しました」と報告。「妊娠中からたくさんの温かいコメントやメッセージ、本当にありがとうございました」…",
+      "groups": [
+        "櫻坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "渡辺梨加",
+          "group": "櫻坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "21afda392c8d07c7",
+      "title": "asmi、暴走する恋心をカラフル＆パンクに描いた「愛カロ厨」MV公開",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1108350",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "summary": "asmiが、2026年10月14日に配信リリースした「愛カロ厨」（読み：アイカロチュウ）のMVを公開した。 本楽曲は、与田祐希主演のテレ東ドラマNEXT『溺愛カレシの作り方 〜セから本命になる女の子の話〜』のオープニングテーマとして書き下ろされた楽曲。「あわ」「ラヴィウス」に続いて⌘ハイノミが作曲・編曲を手がけ、作詞はasmiと⌘ハイノミによる初の共作で制作",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "与田祐希",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "874f3c574d9f0004",
+      "title": "asmiが暴走する恋心を歌う最新ポップチューン、与田祐希主演ドラマOP曲「愛カロ厨」MV公開",
+      "sourceName": "Bezzy",
+      "sourceUrl": "https://bezzy.jp/feed/",
+      "articleUrl": "https://bezzy.jp/2026/12/95946/",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "summary": "“日常に寄り添う歌”を届け続けるシンガーソングライター・asmiが、10月14日(水)に配信リリースした「愛カロ厨」（読み：アイカロチュウ）のMusic Videoを公開した。 与田祐希主演、野村周平共演で放送中のテレ東ドラマNEXT『溺愛カレシの作り方 〜セから本命になる女の子の話〜』のオープニングテーマとして書き下ろされた本楽曲。好きな人に自分の愛を余す",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "与田祐希",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "716f56cfdf1760c7",
+      "title": "元櫻坂46・渡辺梨加、第一子男児の出産を発表「毎日可愛くて、愛おしくて、胸がいっぱい」",
+      "sourceName": "ENCOUNT",
+      "sourceUrl": "https://encount.press/feed/",
+      "articleUrl": "https://encount.press/archives/1110356/",
+      "publishedAt": "2026-12-04T11:43:37.000Z",
+      "summary": "アイドルグループ・櫻坂46の元メンバーの渡辺梨加が4日、インスタグラムを更新し、第一子となる男児の出産を発表した。今年3月に一般男性との結婚を報告 アイドルグループ・櫻坂46の元メンバーの渡辺梨加が4日、インスタグラム […]",
+      "groups": [
+        "櫻坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "渡辺梨加",
+          "group": "櫻坂46",
+          "status": "og"
+        }
+      ]
+    },
     {
       "id": "61ba84d9f1125501",
       "title": "映画『巨頭ｵ』新場面写真解禁、禁忌の怪異に足を踏み入れた前田拳太郎×久保史緒里らの全6点",
@@ -40,8 +128,8 @@
     {
       "id": "4bdba567c3aebdff",
       "title": "乃木坂46賀喜遥香「先輩方からつないできたバトンが…」12年連続12回目の出場「紅白歌合戦」への熱い思いを明かす",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261203-5474091/",
       "publishedAt": "2026-12-03T12:50:00.000Z",
       "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。11月26日（木）の放送では、12月31日（木）に乃木坂46が出場する「第77回NHK紅白歌合戦」について語りました。",
@@ -77,28 +165,6 @@
         {
           "name": "河田陽菜",
           "group": "日向坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "daa2b93b8c78ac33",
-      "title": "乃木坂46加入で断念した“あること”が、半年後に思わぬ形で実現し…新内眞衣「念がこもっていたんでしょうね」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261203-5465087/",
-      "publishedAt": "2026-12-03T11:00:00.000Z",
-      "summary": "元乃木坂46の新内眞衣が、1日に配信されたニッポン放送のポッドキャスト番組『新内眞衣のまいどあり』(毎週火曜17:00頃配信)で、アイドル活動を始めた当時のエピソードを明かした。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "新内眞衣",
-          "group": "乃木坂46",
           "status": "og"
         }
       ]
@@ -276,28 +342,6 @@
       "memberMatches": [
         {
           "name": "白石麻衣",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "44411d3b3d9817c4",
-      "title": "相楽伊織がキャバ嬢に！きらびやかなホルターネックドレス姿披露！",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/sns/683744.html",
-      "publishedAt": "2026-12-01T13:45:19.000Z",
-      "summary": "タレントで元乃木坂46の相楽伊織が11月24日までに自身のInstagramを更新した。相楽伊織はネイビーのホルターネックミニドレスを着用し、美しい肩のラインが際立つ華やかなドレス姿を披露し、「テレ東ドラマ「ライフトレード」毎週(木)24:30から放送中」とコメントを寄 ... The post 相楽伊織がキャバ嬢に！きらびやかなホルターネックドレス姿披露！",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "相楽伊織",
           "group": "乃木坂46",
           "status": "og"
         }
@@ -496,28 +540,6 @@
         {
           "name": "菅井友香",
           "group": "櫻坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "cbf020f8e9e72620",
-      "title": "“父は德永英明”レイニ「仕事の話もあまりしないです」親子ならではの関係性を告白",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261127-5424346/",
-      "publishedAt": "2026-11-27T11:00:00.000Z",
-      "summary": "グランジ・遠山大輔、潮紗理菜がパーソナリティをつとめるTOKYO FMの生放送ラジオ番組「ＪＡ全農 COUNTDOWN JAPAN」（毎週土曜 13:00～13:53）。11月21日（土）は、新潟県の新潟ふるさと村・特設ステージから公開生放送でお届け！ ゲストには、歌手・俳優のレイニさんが登場！ これまでの経歴や、自身初のアニメタイアップとなったシングル「ま",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "潮紗理菜",
-          "group": "日向坂46",
           "status": "og"
         }
       ]
@@ -1404,28 +1426,6 @@
           "name": "井上和",
           "group": "乃木坂46",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "d57c844335608ccd",
-      "title": "永作博美主演×大九明子監督・脚本『あきらめません！』に大森南朋、西野七瀬、伊武雅刀、中尾ミエ",
-      "sourceName": "Bezzy",
-      "sourceUrl": "https://bezzy.jp/feed/",
-      "articleUrl": "https://bezzy.jp/2026/09/92573/",
-      "publishedAt": "2026-09-25T03:00:00.000Z",
-      "summary": "永作博美が主演を務める映画『あきらめません！』の全国公開日が1月22日(金)に決定し、追加キャストとティザービジュアルが解禁された。 本作の原作は、社会問題をユーモアあふれる筆致で描き幅広い層から支持を集める垣谷美雨の同名小説。その映画化の監督・脚本は、『勝手にふるえてろ』『私をくいとめて』で数々の映画賞に輝き、昨年公開の『今日の空が一番好き、とまだ言えない",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "西野七瀬",
-          "group": "乃木坂46",
-          "status": "og"
         }
       ]
     }
