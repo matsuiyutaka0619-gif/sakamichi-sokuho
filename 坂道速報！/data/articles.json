@@ -1,30 +1,104 @@
 {
-  "updatedAt": "2026-12-03T07:37:15.979Z",
+  "updatedAt": "2026-12-04T07:59:25.938Z",
   "articles": [
     {
-      "id": "3bb294e7a9ac99a5",
-      "title": "長濱ねる、ボディーライン際立つノースリーブ黒ロングドレス姿公開「ビジュ強すぎ～」「ステキ」",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612030001118.html",
-      "publishedAt": "2026-12-03T06:59:50.000Z",
-      "summary": "女優の長濱ねる（28）が3日までに、自身のインスタグラムを更新。ドレス姿を投稿した。 「この度、AMDブランドアンバサダーに就任させていただきました！」と報告。ボディーラインが際立つノースリーブの黒ロングドレスショットを公開し「そして昨…",
+      "id": "61ba84d9f1125501",
+      "title": "映画『巨頭ｵ』新場面写真解禁、禁忌の怪異に足を踏み入れた前田拳太郎×久保史緒里らの全6点",
+      "sourceName": "Bezzy",
+      "sourceUrl": "https://bezzy.jp/feed/",
+      "articleUrl": "https://bezzy.jp/2026/12/95930/",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "summary": "主演に前田拳太郎、共演に久保史緒里を迎え12月25日(金)に公開されるホラー映画『巨頭ｵ』の新場面写真が解禁された。 本作の題材となった都市伝説は、2006年2月22日にインターネット掲示板へ投稿されたひとつの奇妙な体験談から始まった。山奥で目にした「巨頭ｵ」と書かれた看板、その先にあった変わり果てた廃村、そして異様に大きな頭を左右に振りながら迫ってくる“何",
       "groups": [
-        "日向坂46",
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "久保史緒里",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "a15c4e59e730eef1",
+      "title": "櫻坂46、全国ツアー「Addiction」広島公演を12月4日からLeminoで独占配信",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/girls2/699933.html",
+      "publishedAt": "2026-12-03T21:30:12.000Z",
+      "summary": "櫻坂46が2025年5月に広島グリーンアリーナで開催した全国ツアー「5th TOUR 2025『Addiction』」の広島公演が、2026年12月4日（金）正午からLeminoで独占配信される。「櫻坂46ライブアーカイブ」の第7弾となる。同ツアーは愛知・福岡・広島のア ... The post 櫻坂46、全国ツアー「Addiction」広島公演を12月4日",
+      "groups": [
         "櫻坂46"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "4bdba567c3aebdff",
+      "title": "乃木坂46賀喜遥香「先輩方からつないできたバトンが…」12年連続12回目の出場「紅白歌合戦」への熱い思いを明かす",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261203-5474091/",
+      "publishedAt": "2026-12-03T12:50:00.000Z",
+      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。11月26日（木）の放送では、12月31日（木）に乃木坂46が出場する「第77回NHK紅白歌合戦」について語りました。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "bc947a3b13ae82fa",
+      "title": "元日向坂46・河田陽菜、初の朗読劇で「がんそほっぺちゃん」役に！ランドセルにつけていた思い出も",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/stage/699904.html",
+      "publishedAt": "2026-12-03T12:00:28.000Z",
+      "summary": "元日向坂46の河田陽菜が、12月12日（土）から20日（日）まで東京・銀座の博品館劇場で上演される朗読劇『ほっぺちゃん』～Dream Reading～に出演する。河田にとって初の朗読劇で、物語の中心となる「がんそほっぺちゃん」を演じる。今年で誕生16周年を迎えたキャラク ... The post 元日向坂46・河田陽菜、初の朗読劇で「がんそほっぺちゃん」役に",
+      "groups": [
+        "日向坂46"
       ],
       "statuses": [
         "og"
       ],
       "memberMatches": [
         {
-          "name": "長濱ねる",
+          "name": "河田陽菜",
           "group": "日向坂46",
           "status": "og"
-        },
+        }
+      ]
+    },
+    {
+      "id": "daa2b93b8c78ac33",
+      "title": "乃木坂46加入で断念した“あること”が、半年後に思わぬ形で実現し…新内眞衣「念がこもっていたんでしょうね」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261203-5465087/",
+      "publishedAt": "2026-12-03T11:00:00.000Z",
+      "summary": "元乃木坂46の新内眞衣が、1日に配信されたニッポン放送のポッドキャスト番組『新内眞衣のまいどあり』(毎週火曜17:00頃配信)で、アイドル活動を始めた当時のエピソードを明かした。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
         {
-          "name": "長濱ねる",
-          "group": "櫻坂46",
+          "name": "新内眞衣",
+          "group": "乃木坂46",
           "status": "og"
         }
       ]
@@ -112,8 +186,8 @@
     {
       "id": "bbf4c358f56becc6",
       "title": "乃木坂46賀喜遥香「奇跡的にみんな揃って…」4期生全員集合のグランピング動画で実感した“同期の絆”",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261202-5465838/",
       "publishedAt": "2026-12-02T12:50:00.000Z",
       "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。11月26日（木）の放送では、生徒（リスナー）から届いたメッセージを紹介しました。",
@@ -132,32 +206,10 @@
       ]
     },
     {
-      "id": "e28b2a34d0986e89",
-      "title": "中学時代、寒い日の帰り道に友人と出し合った120円――「本当に救われて…」元乃木坂46新内眞衣が今も忘れられない思い出を告白",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261202-5414294/",
-      "publishedAt": "2026-12-02T11:00:00.000Z",
-      "summary": "元乃木坂46の新内眞衣が、11月24日に配信されたニッポン放送のポッドキャスト番組『新内眞衣のまいどあり』(毎週火曜17:00頃配信)で、中学時代の忘れられない思い出を語った。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "新内眞衣",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
       "id": "e5ffa53216c7b09e",
       "title": "乃木坂46岡本姫奈、『漫画クリスタル』12月ナレーターを担当「ナレーターのお仕事は初挑戦」「漫画への思いを込めながら全力で頑張った」 11月の田村真佑から乃木坂46メンバーによる豪華リレーが実現",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261202-5463918/",
       "publishedAt": "2026-12-02T09:00:00.000Z",
       "summary": "乃木坂46の岡本姫奈が、BSテレ東のバラエティ番組『漫画クリスタル』(毎週水曜24:30～24:59 ※毎月最終水曜除く)の12月ナレーターを担当する。",
