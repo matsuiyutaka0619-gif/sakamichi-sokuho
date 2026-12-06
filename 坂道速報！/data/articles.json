@@ -1,14 +1,28 @@
 {
-  "updatedAt": "2026-12-06T07:42:59.018Z",
+  "updatedAt": "2026-12-06T20:38:11.752Z",
   "articles": [
     {
-      "id": "27e207c8ac057de6",
-      "title": "中村麗乃、最近ハマっていることは『VIVANT』 映画を見に行くため「一生懸命追いかけています」",
+      "id": "f634fff5a195aec4",
+      "title": "乃木坂46、冬の日本武道館4公演をカラオケルームで生配信 6期生ツアーFINAL、アンダーライブ、大感謝祭",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261206-5498428/",
+      "publishedAt": "2026-12-06T13:42:19.000Z",
+      "summary": "アイドルグループ・乃木坂46が16日から4日間にわたって東京・日本武道館で開催する4公演の模様が、JOYSOUNDの映像視聴サービス「みるハコ」を通じ、全国の対象カラオケルームに生配信される。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "777b60f5a44fb2a4",
+      "title": "過去に20㎏減で印象ガラリ 誠子、“心友”との近影に注目「仲良し」「エエ表情」",
       "sourceName": "ENCOUNT",
       "sourceUrl": "https://encount.press/feed/",
-      "articleUrl": "https://encount.press/archives/1110926/",
-      "publishedAt": "2026-12-06T04:35:55.000Z",
-      "summary": "元乃木坂46で俳優の中村麗乃が6日、都内で行われた『中村麗乃 2027カレンダー』（わくわく製作所）の発売記念イベントに出席。イベント前に囲み取材に応じ、カレンダーのこだわりや、ソロ再始動となった2026年を振り返った。 […]",
+      "articleUrl": "https://encount.press/archives/1111259/",
+      "publishedAt": "2026-12-06T13:10:00.000Z",
+      "summary": "元お笑いコンビ・尼神インターの誠子（38）が、6日までに更新したインスタグラムで、元トップアイドルとの2ショットを披露している。樋口日奈との時間を報告 元お笑いコンビ・尼神インターの誠子（38）が、6日までに更新したイ […]",
       "groups": [
         "乃木坂46"
       ],
@@ -17,9 +31,36 @@
       ],
       "memberMatches": [
         {
-          "name": "中村麗乃",
+          "name": "樋口日奈",
           "group": "乃木坂46",
           "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "ecbf407ce421ad94",
+      "title": "乃木坂46・岡本姫奈、『漫画クリスタル』でナレーター初挑戦！11月の田村真佑からバトン",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/tv/700429.html",
+      "publishedAt": "2026-12-06T09:00:15.000Z",
+      "summary": "乃木坂46の岡本姫奈が、BSテレ東の『漫画クリスタル』で12月のマンスリーナレーターを務める。11月を担当した田村真佑に続き、2カ月連続で乃木坂46のメンバーがナレーションを届ける。ナレーターの仕事は今回が初めてという岡本は、オファーを受けて真っ先に父親に連絡したという ... The post 乃木坂46・岡本姫奈、『漫画クリスタル』でナレーター初挑戦！1",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "田村真佑",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "岡本姫奈",
+          "group": "乃木坂46",
+          "status": "active"
         }
       ]
     },
@@ -92,8 +133,8 @@
     {
       "id": "e8a667a2491034c0",
       "title": "“結成30周年”EGO-WRAPPIN'森雅樹「流行りに乗れているのか分からない」昔抱いた同世代アーティストへの本音とは？",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261205-5486825/",
       "publishedAt": "2026-12-05T02:00:00.000Z",
       "summary": "グランジ・遠山大輔、潮紗理菜がパーソナリティをつとめるTOKYO FMの生放送ラジオ番組「ＪＡ全農 COUNTDOWN JAPAN」（毎週土曜 13:00～13:53）。11月28日（土）の放送には、EGO-WRAPPIN'の中納良恵さん（Vo）と、森雅樹さん（Gt）が登場！ 結成30周年を迎えた心境や、11月25日にリリースされたニューアルバム『Phant",
@@ -154,20 +195,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "a15c4e59e730eef1",
-      "title": "櫻坂46、全国ツアー「Addiction」広島公演を12月4日からLeminoで独占配信",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/girls2/699933.html",
-      "publishedAt": "2026-12-03T21:30:12.000Z",
-      "summary": "櫻坂46が2025年5月に広島グリーンアリーナで開催した全国ツアー「5th TOUR 2025『Addiction』」の広島公演が、2026年12月4日（金）正午からLeminoで独占配信される。「櫻坂46ライブアーカイブ」の第7弾となる。同ツアーは愛知・福岡・広島のア ... The post 櫻坂46、全国ツアー「Addiction」広島公演を12月4日",
-      "groups": [
-        "櫻坂46"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "4bdba567c3aebdff",
