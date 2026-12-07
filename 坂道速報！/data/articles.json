@@ -1,6 +1,200 @@
 {
-  "updatedAt": "2026-12-06T20:38:11.752Z",
+  "updatedAt": "2026-12-07T08:25:00.294Z",
   "articles": [
+    {
+      "id": "b887d9eaa260859f",
+      "title": "乃木坂46岡本姫奈、1st写真集発売決定「宝物のような1冊」 フィンランドで500kmあまりの距離を移動しながら撮影",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261207-5494899/",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "summary": "乃木坂46の岡本姫奈が2027年2月2日、1st写真集『タイトル未定』(ワニブックス 2,970円 A4/160ページ)を発売する。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "岡本姫奈",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "f799f732d103f380",
+      "title": "さゆりんご松村沙友理「王子とはクリスマスの会話をしてない。不仲じゃないんですよ」",
+      "sourceName": "日刊スポーツ 芸能",
+      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612070001154.html",
+      "publishedAt": "2026-12-07T07:51:26.000Z",
+      "summary": "“さゆりんご”ことタレント松村沙友理（34）が7日、都内でLINEの新機能「お願い」と「LINE AI PET」の発表会見に出席した。 この日からリリース開始のAI「お願い」は、LINEのトークルームで会話中に話しかけるだけで最適な答え…",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "松村沙友理",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "5c2103ee400df695",
+      "title": "『進撃の巨人』ファンの菅井友香、私物の調査兵団ジャケット着用 “推し”はアルミン「アイドルのような存在」",
+      "sourceName": "ENCOUNT",
+      "sourceUrl": "https://encount.press/feed/",
+      "articleUrl": "https://encount.press/archives/1111739/",
+      "publishedAt": "2026-12-07T06:15:43.000Z",
+      "summary": "櫻坂46の元メンバーで俳優の菅井友香が7日、都内で行われたコーエーテクモゲームス『進撃の巨人3』完成発表会に、お笑いコンビ・錦鯉（長谷川雅紀、渡辺隆）とともに参加した。今後挑戦してみたいことは「陶芸」 櫻坂46の元メン […]",
+      "groups": [
+        "櫻坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "菅井友香",
+          "group": "櫻坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "119e5ca669e0abee",
+      "title": "育児奮闘中の松村沙友理、今年の漢字は「走」 夫ののろけ話も「王子ですから」",
+      "sourceName": "ENCOUNT",
+      "sourceUrl": "https://encount.press/feed/",
+      "articleUrl": "https://encount.press/archives/1111428/",
+      "publishedAt": "2026-12-07T06:09:15.000Z",
+      "summary": "タレントの松村沙友理が7日、都内で行われた「LINE」AI新機能発表会・先行体験会に出席した。自身のプライベートなどについて語った。「気持ち的にも」常に走っていた1年 タレントの松村沙友理が7日、都内で行われた「LIN […]",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "松村沙友理",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "f90d529a0aa08361",
+      "title": "“55歳”錦鯉・長谷川、ゲートボール界の若手を目指す 相方・渡辺「まだ年下でいたいのかよ」",
+      "sourceName": "ENCOUNT",
+      "sourceUrl": "https://encount.press/feed/",
+      "articleUrl": "https://encount.press/archives/1111709/",
+      "publishedAt": "2026-12-07T05:58:40.000Z",
+      "summary": "お笑いコンビ・錦鯉（長谷川雅紀、渡辺隆）が7日、都内で行われた『進撃の巨人3』完成発表会に、俳優の菅井友香とともに参加した。長谷川「若手だとかわいがってもらえたりする」 お笑いコンビ・錦鯉（長谷川雅紀、渡辺隆）が7日、 […]",
+      "groups": [
+        "櫻坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "菅井友香",
+          "group": "櫻坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "27d9777d1596b961",
+      "title": "日向坂46・正源司陽子＆山下葉留花、ラーメン店の謎の作法に困惑！生の長ネギを渡され「え…？」",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/web/700475.html",
+      "publishedAt": "2026-12-06T22:00:35.000Z",
+      "summary": "日向坂46の正源司陽子と山下葉留花が、11月30日にABEMAで放送された『アナザーゾーン〜リリスの世界へようこそ〜』の初回に登場した。白石麻衣とシソンヌがMCを務めるドッキリ番組で、2人はラーメンの食べ歩きロケのはずが、独特の作法を求められる店に足を踏み入れた。店で教 ... The post 日向坂46・正源司陽子＆山下葉留花、ラーメン店の謎の作法に困惑",
+      "groups": [
+        "日向坂46",
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active",
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "正源司陽子",
+          "group": "日向坂46",
+          "status": "active"
+        },
+        {
+          "name": "山下葉留花",
+          "group": "日向坂46",
+          "status": "active"
+        },
+        {
+          "name": "白石麻衣",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "66bcf456bb00f28e",
+      "title": "日向坂46・金村美玖、丹生明里との誕プレは「値段を決めて」＆TEAM・JOは本人抜きのLINEで相談",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/web/700466.html",
+      "publishedAt": "2026-12-06T21:30:52.000Z",
+      "summary": "日向坂46の金村美玖と＆TEAMのJOが、11月28日にABEMAで放送された『裏垢ウララカ』の初回に出演し、誕生日プレゼントの選び方を明かした。金村は、元日向坂46の丹生明里と毎年プレゼントを交換しているといい、予算を決めて欲しいものを先に伝え合うと説明。「ティファー ... The post 日向坂46・金村美玖、丹生明里との誕プレは「値段を決めて」＆T",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "active",
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "金村美玖",
+          "group": "日向坂46",
+          "status": "active"
+        },
+        {
+          "name": "丹生明里",
+          "group": "日向坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "771af7db8cd8fe8b",
+      "title": "乃木坂46・増田三莉音、サンタ姿で『週刊少年チャンピオン』表紙に！巻頭グラビアでは制服姿も",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/girls2/700458.html",
+      "publishedAt": "2026-12-06T21:00:42.000Z",
+      "summary": "乃木坂46の増田三莉音が、12月3日発売の『週刊少年チャンピオン』2027年1号の表紙＆巻頭グラビアに登場した。「2号連続乃木坂46 Xmas」の第1弾で、サンタ姿や制服姿を披露している。乃木坂46の6期生オーディションで「週刊少年チャンピオン メディア賞」を受賞した増 ... The post 乃木坂46・増田三莉音、サンタ姿で『週刊少年チャンピオン』表紙",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "増田三莉音",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "f634fff5a195aec4",
       "title": "乃木坂46、冬の日本武道館4公演をカラオケルームで生配信 6期生ツアーFINAL、アンダーライブ、大感謝祭",
@@ -14,28 +208,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "777b60f5a44fb2a4",
-      "title": "過去に20㎏減で印象ガラリ 誠子、“心友”との近影に注目「仲良し」「エエ表情」",
-      "sourceName": "ENCOUNT",
-      "sourceUrl": "https://encount.press/feed/",
-      "articleUrl": "https://encount.press/archives/1111259/",
-      "publishedAt": "2026-12-06T13:10:00.000Z",
-      "summary": "元お笑いコンビ・尼神インターの誠子（38）が、6日までに更新したインスタグラムで、元トップアイドルとの2ショットを披露している。樋口日奈との時間を報告 元お笑いコンビ・尼神インターの誠子（38）が、6日までに更新したイ […]",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "樋口日奈",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
     },
     {
       "id": "ecbf407ce421ad94",
@@ -104,28 +276,6 @@
         {
           "name": "白石麻衣",
           "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "375bcbc7f6c6bbd2",
-      "title": "元日向坂46富田鈴花「だから今、自分に対しても言いました」――地元で働くことになったが、一人暮らし当時のものを捨てられない新社会人へのアドバイス「私も…」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261205-5465265/",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "summary": "元日向坂46の富田鈴花が、ニッポン放送のビデオポッドキャスト番組『Looopでんき presents 佐藤満春・富田鈴花の2人におまかせ』(毎週火曜18:00～)に出演。自宅にあったおもちゃを手放した際のエピソードを披露した。",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "富田鈴花",
-          "group": "日向坂46",
           "status": "og"
         }
       ]
@@ -285,33 +435,6 @@
       ]
     },
     {
-      "id": "e5ffa53216c7b09e",
-      "title": "乃木坂46岡本姫奈、『漫画クリスタル』12月ナレーターを担当「ナレーターのお仕事は初挑戦」「漫画への思いを込めながら全力で頑張った」 11月の田村真佑から乃木坂46メンバーによる豪華リレーが実現",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261202-5463918/",
-      "publishedAt": "2026-12-02T09:00:00.000Z",
-      "summary": "乃木坂46の岡本姫奈が、BSテレ東のバラエティ番組『漫画クリスタル』(毎週水曜24:30～24:59 ※毎月最終水曜除く)の12月ナレーターを担当する。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "田村真佑",
-          "group": "乃木坂46",
-          "status": "active"
-        },
-        {
-          "name": "岡本姫奈",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "8b675ba45737e317",
       "title": "乃木坂46賀喜遥香「顔面が美人すぎ！」新曲「君ロス」MVのサムネイルに映る井上和を絶賛！MV撮影裏話も",
       "sourceName": "マイナビニュース 芸能",
@@ -423,43 +546,6 @@
         {
           "name": "賀喜遥香",
           "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "899bfad5d45b6420",
-      "title": "日向坂46藤嶌果歩「トリュフでテンション上がるのって子どもですか？」松尾桜と「氣志團万博2026」の豪華ケータリング話で大盛り上がり！",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261130-5449219/",
-      "publishedAt": "2026-11-30T12:50:00.000Z",
-      "summary": "日向坂46の髙橋未来虹、藤嶌果歩、山下葉留花、松尾桜が週替わりでパーソナリティを務めるTOKYO FMのラジオ番組「ローソン presents 日向坂46のほっとひといき！」（毎週金曜 11:30～11:55）。この番組は、ランチ前に「ほっ」とするような“癒やし”の時間をお届けすることを目指していますが、たまに（？）脱線してしまう番組です。11月20日（金）",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "髙橋未来虹",
-          "group": "日向坂46",
-          "status": "active"
-        },
-        {
-          "name": "藤嶌果歩",
-          "group": "日向坂46",
-          "status": "active"
-        },
-        {
-          "name": "山下葉留花",
-          "group": "日向坂46",
-          "status": "active"
-        },
-        {
-          "name": "松尾桜",
-          "group": "日向坂46",
           "status": "active"
         }
       ]
