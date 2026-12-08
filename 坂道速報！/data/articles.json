@@ -1,6 +1,100 @@
 {
-  "updatedAt": "2026-12-07T08:25:00.294Z",
+  "updatedAt": "2026-12-08T02:11:36.059Z",
   "articles": [
+    {
+      "id": "60e5dbef9a9e491f",
+      "title": "長濱ねる、キュートすぎる私服ショットを大量投稿！",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/sns/700354.html",
+      "publishedAt": "2026-12-07T22:45:37.000Z",
+      "summary": "タレントの長濱ねるが12月5日、自身のInstagramを更新した。長濱は花柄のニットやサングラスを取り入れた、ショートヘアが映える冬の私服コーデを披露し、「ふゆ、しふく」とコメントを添えて、複数の写真を投稿した。長濱は12月11日に2027年の卓上カレンダーを発売予定 ... The post 長濱ねる、キュートすぎる私服ショットを大量投稿！ first ",
+      "groups": [
+        "日向坂46",
+        "櫻坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "長濱ねる",
+          "group": "日向坂46",
+          "status": "og"
+        },
+        {
+          "name": "長濱ねる",
+          "group": "櫻坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "4d304909668c0a41",
+      "title": "香取慎吾 井ノ原快彦『高校生家族』ステージで笑みあふれるハグ！「変な伏線とかも全然ない」",
+      "sourceName": "Edge Line",
+      "sourceUrl": "https://www.edgeline-tokyo.com/feed",
+      "articleUrl": "https://www.edgeline-tokyo.com/entertainment/209742",
+      "publishedAt": "2026-12-07T14:13:13.000Z",
+      "summary": "『新しい地図』香取慎吾が12月7日に都内で主演映画『高校生家族』（監督：瑠東東一郎／配給：東映）プレミアイベントを俳優・仲里依紗、齋藤潤、永尾柚乃、井ノ原快彦、水沢林太郎、『INI』木村柾哉、影山優佳、本田望結、瑠東東...",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "影山優佳",
+          "group": "日向坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "a807f849d7738684",
+      "title": "乃木坂46賀喜遥香「個展の私はほとんど髪が長いと思います（笑）」初の個展「Heartrium」への思いを語る",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261207-5506790/",
+      "publishedAt": "2026-12-07T12:50:00.000Z",
+      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。12月3日（木）の放送では、2027年1月15日（金）からGALLERY X BY PARCO（渋谷PARCO B1F）で開催される遥香先生初の個展「Heartrium（ハートリウム）」について語りました。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "19e5dacedac56ed9",
+      "title": "エース復活! EARTH JETS・石井一馬が土壇場で決めた“鋼鉄プッシュ” 【Mリーグ 12月4日(金)麻雀ch 2試合目】中田花奈 VS 鈴木優 VS 石井一馬 VS 瀬戸熊直樹",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261207-5502673/",
+      "publishedAt": "2026-12-07T11:00:00.000Z",
+      "summary": "最高位戦日本プロ麻雀協会所属、石井一馬。初年度はチームが10チーム中10位と苦しむ中で、160ポイント強のプラスで気を吐いた。2シーズン目となる今季は、個人としてはマイナスが先行する苦しい日々が続いていたが、復活のきっかけとなるような「意志の打牌」があったので、この記事で紹介したい。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "中田花奈",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
     {
       "id": "b887d9eaa260859f",
       "title": "乃木坂46岡本姫奈、1st写真集発売決定「宝物のような1冊」 フィンランドで500kmあまりの距離を移動しながら撮影",
@@ -20,94 +114,6 @@
           "name": "岡本姫奈",
           "group": "乃木坂46",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "f799f732d103f380",
-      "title": "さゆりんご松村沙友理「王子とはクリスマスの会話をしてない。不仲じゃないんですよ」",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612070001154.html",
-      "publishedAt": "2026-12-07T07:51:26.000Z",
-      "summary": "“さゆりんご”ことタレント松村沙友理（34）が7日、都内でLINEの新機能「お願い」と「LINE AI PET」の発表会見に出席した。 この日からリリース開始のAI「お願い」は、LINEのトークルームで会話中に話しかけるだけで最適な答え…",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "松村沙友理",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "5c2103ee400df695",
-      "title": "『進撃の巨人』ファンの菅井友香、私物の調査兵団ジャケット着用 “推し”はアルミン「アイドルのような存在」",
-      "sourceName": "ENCOUNT",
-      "sourceUrl": "https://encount.press/feed/",
-      "articleUrl": "https://encount.press/archives/1111739/",
-      "publishedAt": "2026-12-07T06:15:43.000Z",
-      "summary": "櫻坂46の元メンバーで俳優の菅井友香が7日、都内で行われたコーエーテクモゲームス『進撃の巨人3』完成発表会に、お笑いコンビ・錦鯉（長谷川雅紀、渡辺隆）とともに参加した。今後挑戦してみたいことは「陶芸」 櫻坂46の元メン […]",
-      "groups": [
-        "櫻坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "菅井友香",
-          "group": "櫻坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "119e5ca669e0abee",
-      "title": "育児奮闘中の松村沙友理、今年の漢字は「走」 夫ののろけ話も「王子ですから」",
-      "sourceName": "ENCOUNT",
-      "sourceUrl": "https://encount.press/feed/",
-      "articleUrl": "https://encount.press/archives/1111428/",
-      "publishedAt": "2026-12-07T06:09:15.000Z",
-      "summary": "タレントの松村沙友理が7日、都内で行われた「LINE」AI新機能発表会・先行体験会に出席した。自身のプライベートなどについて語った。「気持ち的にも」常に走っていた1年 タレントの松村沙友理が7日、都内で行われた「LIN […]",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "松村沙友理",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "f90d529a0aa08361",
-      "title": "“55歳”錦鯉・長谷川、ゲートボール界の若手を目指す 相方・渡辺「まだ年下でいたいのかよ」",
-      "sourceName": "ENCOUNT",
-      "sourceUrl": "https://encount.press/feed/",
-      "articleUrl": "https://encount.press/archives/1111709/",
-      "publishedAt": "2026-12-07T05:58:40.000Z",
-      "summary": "お笑いコンビ・錦鯉（長谷川雅紀、渡辺隆）が7日、都内で行われた『進撃の巨人3』完成発表会に、俳優の菅井友香とともに参加した。長谷川「若手だとかわいがってもらえたりする」 お笑いコンビ・錦鯉（長谷川雅紀、渡辺隆）が7日、 […]",
-      "groups": [
-        "櫻坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "菅井友香",
-          "group": "櫻坂46",
-          "status": "og"
         }
       ]
     },
@@ -198,8 +204,8 @@
     {
       "id": "f634fff5a195aec4",
       "title": "乃木坂46、冬の日本武道館4公演をカラオケルームで生配信 6期生ツアーFINAL、アンダーライブ、大感謝祭",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261206-5498428/",
       "publishedAt": "2026-12-06T13:42:19.000Z",
       "summary": "アイドルグループ・乃木坂46が16日から4日間にわたって東京・日本武道館で開催する4公演の模様が、JOYSOUNDの映像視聴サービス「みるハコ」を通じ、全国の対象カラオケルームに生配信される。",
@@ -1393,28 +1399,6 @@
           "name": "与田祐希",
           "group": "乃木坂46",
           "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "a6132734d0421d68",
-      "title": "日向坂46「それでもいつか」MV公開、下田衣珠季センターで五期生10人が思い思いの表情で歌う",
-      "sourceName": "Bezzy",
-      "sourceUrl": "https://bezzy.jp/feed/",
-      "articleUrl": "https://bezzy.jp/2026/09/92677/",
-      "publishedAt": "2026-09-27T15:45:00.000Z",
-      "summary": "日向坂46が、9月30日(水)に発売する18thシングル収録曲から五期生メンバー歌唱曲「それでもいつか」のMusic Videoを公開した。 五期生の中で、本作でセンターを務めるのは下田衣珠季。本日までフォーメーションは発表されておらず、公開された映像によって明らかとなった。 濵田明日也が監督を務めた今回のMusic Videoでは、五期生一人ひとりが自分の",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "下田衣珠季",
-          "group": "日向坂46",
-          "status": "active"
         }
       ]
     }
