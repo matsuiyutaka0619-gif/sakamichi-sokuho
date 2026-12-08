@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-08T02:11:36.059Z",
+  "updatedAt": "2026-12-08T18:39:46.449Z",
   "articles": [
+    {
+      "id": "d2f9fef8a9e34a2e",
+      "title": "元乃木坂46 和田まあや、OG大集合の披露宴オフショ グループ楽曲を披露し「一生のお友達に出会えた」",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2607602.html",
+      "publishedAt": "2026-12-08T10:37:52.000Z",
+      "summary": "元乃木坂46の和田まあやが、結婚披露宴の写真を自身のInstagramに公開している。 今年4月、メディア制作に携わっている男性との結婚を発表した和田。9月に開かれた披露宴でのウエディングフォトを和田は順次公開してお",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "和田まあや",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "45d5505223b0c062",
+      "title": "大好きだった欅坂46に加入するも「私たち2期生は邪魔者だと思ってた」「本当に真っ暗でした」 櫻坂46新キャプテン・山崎天を救った先輩の言葉と、心境が変わった転機",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261208-5510865/",
+      "publishedAt": "2026-12-08T02:45:00.000Z",
+      "summary": "大好きだった欅坂46に加入したものの、「私たち2期生は邪魔者だって思ってた」と振り返る櫻坂46の新キャプテン・山崎天(「崎」は「たつさき」)。どうすればいいのか分からず、目の前が真っ暗だったという彼女を救ってくれたのは、先輩メンバーから掛けられた言葉だった。11月29日深夜に放送されたTOKYO FMのラジオ番組『澤本・権八のすぐに終わりますから。』(毎週日",
+      "groups": [
+        "櫻坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山﨑天",
+          "group": "櫻坂46",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "60e5dbef9a9e491f",
       "title": "長濱ねる、キュートすぎる私服ショットを大量投稿！",
@@ -68,50 +112,6 @@
       "memberMatches": [
         {
           "name": "賀喜遥香",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "19e5dacedac56ed9",
-      "title": "エース復活! EARTH JETS・石井一馬が土壇場で決めた“鋼鉄プッシュ” 【Mリーグ 12月4日(金)麻雀ch 2試合目】中田花奈 VS 鈴木優 VS 石井一馬 VS 瀬戸熊直樹",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261207-5502673/",
-      "publishedAt": "2026-12-07T11:00:00.000Z",
-      "summary": "最高位戦日本プロ麻雀協会所属、石井一馬。初年度はチームが10チーム中10位と苦しむ中で、160ポイント強のプラスで気を吐いた。2シーズン目となる今季は、個人としてはマイナスが先行する苦しい日々が続いていたが、復活のきっかけとなるような「意志の打牌」があったので、この記事で紹介したい。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "中田花奈",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "b887d9eaa260859f",
-      "title": "乃木坂46岡本姫奈、1st写真集発売決定「宝物のような1冊」 フィンランドで500kmあまりの距離を移動しながら撮影",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261207-5494899/",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "summary": "乃木坂46の岡本姫奈が2027年2月2日、1st写真集『タイトル未定』(ワニブックス 2,970円 A4/160ページ)を発売する。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "岡本姫奈",
           "group": "乃木坂46",
           "status": "active"
         }
@@ -260,28 +260,6 @@
         {
           "name": "渡邉美穂",
           "group": "日向坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "acf4a3cb1dc804d1",
-      "title": "M!LK・吉田仁人、幼少期のダンス映像を初公開！白石麻衣＆せいやと『さよならビデオ』に出演",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/tv/700395.html",
-      "publishedAt": "2026-12-05T21:00:12.000Z",
-      "summary": "東海テレビの『思い出テープ救出大作戦 さよならビデオ』第3弾が、12月8日（火）20時から東海ローカルで放送される。日本民間放送連盟賞を受賞した同番組は、今回が初のゴールデン帯での放送。霜降り明星のせいやがMCを務め、白石麻衣とM!LKの吉田仁人がゲスト出演する。番組で ... The post M!LK・吉田仁人、幼少期のダンス映像を初公開！白石麻衣＆せい",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "白石麻衣",
-          "group": "乃木坂46",
           "status": "og"
         }
       ]
