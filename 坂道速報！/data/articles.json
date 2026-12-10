@@ -1,6 +1,99 @@
 {
-  "updatedAt": "2026-12-10T03:13:29.188Z",
+  "updatedAt": "2026-12-10T22:57:17.151Z",
   "articles": [
+    {
+      "id": "a0749d1b4d0a4c91",
+      "title": "末澤誠也＆永瀬莉子『奇妙な家』クランクイン 追加キャストに樋口日奈、高橋侃ら",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2610358.html",
+      "publishedAt": "2026-12-10T21:00:14.000Z",
+      "summary": "2027年1月7日より読売テレビ・日本テレビ系で放送がスタートするAぇ! groupの末澤誠也が主演を務める新木曜ドラマ『奇妙な家 ～【報告】とある未解決事件について～』がクランクインを迎え、あわせて追加キャストとして",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "樋口日奈",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "533a6afeba2ae7fc",
+      "title": "Aぇ! group末澤誠也主演『奇妙な家』 樋口日奈、高橋侃、深水元基、矢島健一の出演決定",
+      "sourceName": "ENCOUNT",
+      "sourceUrl": "https://encount.press/feed/",
+      "articleUrl": "https://encount.press/archives/1113643/",
+      "publishedAt": "2026-12-10T21:00:00.000Z",
+      "summary": "Aぇ! groupの末澤誠也が主演を務め、俳優の永瀬莉子が共演する読売テレビ・日本テレビ系連続ドラマ『奇妙な家 ～【報告】とある未解決事件について～』（2027年1月7日スタート、木曜午後11時59分）に、樋口日奈、高橋 […]",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "樋口日奈",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "b6a98b8243398846",
+      "title": "相楽伊織、肩出しトップスから美肌チラ見せ！バースデーイベントのショット公開",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/sns/700691.html",
+      "publishedAt": "2026-12-10T12:00:28.000Z",
+      "summary": "タレントで元乃木坂46の相楽伊織が12月7日までに自身のXを更新した。相楽伊織は肩出しトップスに黒のショートパンツとロングブーツを合わせ、美脚際立つ大人可愛いコーデを披露し、「バースデーイベントありがとうございました！めっっちゃ楽しかったし久々の握手会がまったりで良すぎ ... The post 相楽伊織、肩出しトップスから美肌チラ見せ！バースデーイベントの",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "相楽伊織",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "6b750e055d4c111b",
+      "title": "乃木坂46賀喜遥香が告白…同期・遠藤さくらへの“特別な思い”「私の乃木坂人生は、さくちゃんとともにある」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261210-5526349/",
+      "publishedAt": "2026-12-10T11:50:00.000Z",
+      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。12月3日（木）の放送では、12月2日にリリースされたシングル「君ロス」に収録されている楽曲「不文律」で、遥香先生とともに歌う同期・遠藤さくら先生への思いを語りました。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "遠藤さくら",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "6c7deb8615219495",
       "title": "飯豊まりえ、西野七瀬とのディズニーシー写真を初公開！赤いドレスで理想のクリスマスを語る",
@@ -26,8 +119,8 @@
     {
       "id": "fb893b6a817cd7af",
       "title": "賀喜遥香「先輩が大好きだし、乃木坂46が大好き！」同期・遠藤さくらと約3年ぶりの“ユニット曲”に歓喜",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261209-5521269/",
       "publishedAt": "2026-12-09T11:50:00.000Z",
       "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。12月3日（木）の放送では、12月2日にリリースされた43枚目のシングル「君ロス」に収録されている楽曲「不文律」について語りました。",
@@ -91,34 +184,6 @@
           "name": "石塚瑶季",
           "group": "日向坂46",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "60e5dbef9a9e491f",
-      "title": "長濱ねる、キュートすぎる私服ショットを大量投稿！",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/sns/700354.html",
-      "publishedAt": "2026-12-07T22:45:37.000Z",
-      "summary": "タレントの長濱ねるが12月5日、自身のInstagramを更新した。長濱は花柄のニットやサングラスを取り入れた、ショートヘアが映える冬の私服コーデを披露し、「ふゆ、しふく」とコメントを添えて、複数の写真を投稿した。長濱は12月11日に2027年の卓上カレンダーを発売予定 ... The post 長濱ねる、キュートすぎる私服ショットを大量投稿！ first ",
-      "groups": [
-        "日向坂46",
-        "櫻坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "長濱ねる",
-          "group": "日向坂46",
-          "status": "og"
-        },
-        {
-          "name": "長濱ねる",
-          "group": "櫻坂46",
-          "status": "og"
         }
       ]
     },
@@ -219,28 +284,6 @@
       "memberMatches": [
         {
           "name": "久保史緒里",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "4bdba567c3aebdff",
-      "title": "乃木坂46賀喜遥香「先輩方からつないできたバトンが…」12年連続12回目の出場「紅白歌合戦」への熱い思いを明かす",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261203-5474091/",
-      "publishedAt": "2026-12-03T12:50:00.000Z",
-      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。11月26日（木）の放送では、12月31日（木）に乃木坂46が出場する「第77回NHK紅白歌合戦」について語りました。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "賀喜遥香",
           "group": "乃木坂46",
           "status": "active"
         }
