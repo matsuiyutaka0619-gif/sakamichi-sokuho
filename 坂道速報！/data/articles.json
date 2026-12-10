@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-09T11:35:03.846Z",
+  "updatedAt": "2026-12-10T03:13:29.188Z",
   "articles": [
+    {
+      "id": "6c7deb8615219495",
+      "title": "飯豊まりえ、西野七瀬とのディズニーシー写真を初公開！赤いドレスで理想のクリスマスを語る",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/actor/700965.html",
+      "publishedAt": "2026-12-09T21:00:46.000Z",
+      "summary": "俳優でモデルの飯豊まりえが12月8日、「JCB マジカル クリスマス 2027発表会」に登壇した。2年連続の登壇となった飯豊は、キャンペーンカラーの赤いドレス姿で、親友・西野七瀬とのプライベート写真を初公開した。写真は、4月に2人で東京ディズニーシー（R）を訪れたときの ... The post 飯豊まりえ、西野七瀬とのディズニーシー写真を初公開！赤いドレス",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "西野七瀬",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "fb893b6a817cd7af",
+      "title": "賀喜遥香「先輩が大好きだし、乃木坂46が大好き！」同期・遠藤さくらと約3年ぶりの“ユニット曲”に歓喜",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261209-5521269/",
+      "publishedAt": "2026-12-09T11:50:00.000Z",
+      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。12月3日（木）の放送では、12月2日にリリースされた43枚目のシングル「君ロス」に収録されている楽曲「不文律」について語りました。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "遠藤さくら",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "e07d993345b4073b",
       "title": "元櫻坂46・土生瑞穂が目黒でファッションイベント開催！自ら選んだヴィンテージ古着300点以上が並ぶ",
@@ -19,50 +68,6 @@
         {
           "name": "土生瑞穂",
           "group": "櫻坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "e9aa0a34b2a7ac25",
-      "title": "山口もえ、井上和香＆安めぐみと３ショット「母は皆忙しい」井上の子どもに「きゅんきゅん」",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612090001509.html",
-      "publishedAt": "2026-12-09T08:47:55.000Z",
-      "summary": "女優山口もえ（49）が9日までに、インスタグラムを更新。タレントの井上和香、安めぐみとのランチショットを公開した。 投稿では、3人が肩を寄せ合って笑顔を見せる写真を公開。黒のタートルネックの井上、水色のニットの山口、グレーのニットの安が…",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "井上和",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "b2dfa0bcd39fa93e",
-      "title": "与田祐希、マフラーから“チラ見せ”横顔ショット シンプルかわいい冬コーデ披露",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2608682.html",
-      "publishedAt": "2026-12-09T08:20:57.000Z",
-      "summary": "タレント、俳優の与田祐希がInstagramを更新。美容誌『MAQUIA』（集英社）の撮影時によると思われるオフショットを投稿した。 与田「冬だね〜 あたたかくしてね〜」と綴りながら冬コーデを披露。デニムジャケットに",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "与田祐希",
-          "group": "乃木坂46",
           "status": "og"
         }
       ]
@@ -118,28 +123,6 @@
       ]
     },
     {
-      "id": "4d304909668c0a41",
-      "title": "香取慎吾 井ノ原快彦『高校生家族』ステージで笑みあふれるハグ！「変な伏線とかも全然ない」",
-      "sourceName": "Edge Line",
-      "sourceUrl": "https://www.edgeline-tokyo.com/feed",
-      "articleUrl": "https://www.edgeline-tokyo.com/entertainment/209742",
-      "publishedAt": "2026-12-07T14:13:13.000Z",
-      "summary": "『新しい地図』香取慎吾が12月7日に都内で主演映画『高校生家族』（監督：瑠東東一郎／配給：東映）プレミアイベントを俳優・仲里依紗、齋藤潤、永尾柚乃、井ノ原快彦、水沢林太郎、『INI』木村柾哉、影山優佳、本田望結、瑠東東...",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "影山優佳",
-          "group": "日向坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
       "id": "a807f849d7738684",
       "title": "乃木坂46賀喜遥香「個展の私はほとんど髪が長いと思います（笑）」初の個展「Heartrium」への思いを語る",
       "sourceName": "マイナビニュース 芸能",
@@ -156,90 +139,6 @@
       "memberMatches": [
         {
           "name": "賀喜遥香",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "27d9777d1596b961",
-      "title": "日向坂46・正源司陽子＆山下葉留花、ラーメン店の謎の作法に困惑！生の長ネギを渡され「え…？」",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/web/700475.html",
-      "publishedAt": "2026-12-06T22:00:35.000Z",
-      "summary": "日向坂46の正源司陽子と山下葉留花が、11月30日にABEMAで放送された『アナザーゾーン〜リリスの世界へようこそ〜』の初回に登場した。白石麻衣とシソンヌがMCを務めるドッキリ番組で、2人はラーメンの食べ歩きロケのはずが、独特の作法を求められる店に足を踏み入れた。店で教 ... The post 日向坂46・正源司陽子＆山下葉留花、ラーメン店の謎の作法に困惑",
-      "groups": [
-        "日向坂46",
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active",
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "正源司陽子",
-          "group": "日向坂46",
-          "status": "active"
-        },
-        {
-          "name": "山下葉留花",
-          "group": "日向坂46",
-          "status": "active"
-        },
-        {
-          "name": "白石麻衣",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "66bcf456bb00f28e",
-      "title": "日向坂46・金村美玖、丹生明里との誕プレは「値段を決めて」＆TEAM・JOは本人抜きのLINEで相談",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/web/700466.html",
-      "publishedAt": "2026-12-06T21:30:52.000Z",
-      "summary": "日向坂46の金村美玖と＆TEAMのJOが、11月28日にABEMAで放送された『裏垢ウララカ』の初回に出演し、誕生日プレゼントの選び方を明かした。金村は、元日向坂46の丹生明里と毎年プレゼントを交換しているといい、予算を決めて欲しいものを先に伝え合うと説明。「ティファー ... The post 日向坂46・金村美玖、丹生明里との誕プレは「値段を決めて」＆T",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "active",
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "金村美玖",
-          "group": "日向坂46",
-          "status": "active"
-        },
-        {
-          "name": "丹生明里",
-          "group": "日向坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "771af7db8cd8fe8b",
-      "title": "乃木坂46・増田三莉音、サンタ姿で『週刊少年チャンピオン』表紙に！巻頭グラビアでは制服姿も",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/girls2/700458.html",
-      "publishedAt": "2026-12-06T21:00:42.000Z",
-      "summary": "乃木坂46の増田三莉音が、12月3日発売の『週刊少年チャンピオン』2027年1号の表紙＆巻頭グラビアに登場した。「2号連続乃木坂46 Xmas」の第1弾で、サンタ姿や制服姿を披露している。乃木坂46の6期生オーディションで「週刊少年チャンピオン メディア賞」を受賞した増 ... The post 乃木坂46・増田三莉音、サンタ姿で『週刊少年チャンピオン』表紙",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "増田三莉音",
           "group": "乃木坂46",
           "status": "active"
         }
@@ -1265,22 +1164,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "1e5c034f7569fee5",
-      "title": "青葉坂46の所属先発表は来年12月19日、オリジナル曲リリースや冠番組など活動内容が明らかに",
-      "sourceName": "Bezzy",
-      "sourceUrl": "https://bezzy.jp/feed/",
-      "articleUrl": "https://bezzy.jp/2026/10/92815/",
-      "publishedAt": "2026-10-01T09:05:00.000Z",
-      "summary": "現在メンバーを募集している新たな坂道グループ“青葉坂46”のオーディション後の活動内容が発表された。 すでに発表されている通り、青葉坂46の活動期間は約1年間。その後、乃木坂46の7期生・櫻坂46の5期生・日向坂46の6期生のいずれかへと配属となるが、2027年以降の活動内容と解散ライブの開催と日程が本日明らかとなった。 青葉坂46の解散ライブは2027年1",
-      "groups": [
-        "乃木坂46",
-        "櫻坂46",
-        "日向坂46"
-      ],
-      "statuses": [],
-      "memberMatches": []
     }
   ]
 }
