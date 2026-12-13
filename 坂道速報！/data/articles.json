@@ -1,36 +1,14 @@
 {
-  "updatedAt": "2026-12-13T04:34:26.684Z",
+  "updatedAt": "2026-12-13T21:49:01.011Z",
   "articles": [
     {
-      "id": "9d6a34c109410587",
-      "title": "「結構寂しい」「毎年…」元日向坂46富田鈴花が吐露したこれまで過ごした年越しの“リアル”とは",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261212-5520723/",
-      "publishedAt": "2026-12-12T12:30:00.000Z",
-      "summary": "元日向坂46の富田鈴花が、8日に配信されたニッポン放送のビデオポッドキャスト番組『Looopでんき presents 佐藤満春・富田鈴花の2人におまかせ』(毎週火曜18:00～)に出演。今年の年末年始の過ごし方について語った。",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "富田鈴花",
-          "group": "日向坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "f547bb4f8885c201",
-      "title": "街中で乃木坂46元メンバーと偶然すれ違うも…新内眞衣が“声をかけられなかった”理由とは「しかも後輩なんですよ」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261212-5520838/",
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "summary": "元乃木坂46の新内眞衣が、8日に配信されたニッポン放送のポッドキャスト番組『新内眞衣のまいどあり』(毎週火曜17:00頃配信)に出演。街中で乃木坂46の元メンバーと偶然すれ違った際のエピソードを明かした。",
+      "id": "4516813a75bf3af1",
+      "title": "『あいまい弁護士 相原舞』八木勇征が白石麻衣の弟役に 眞島秀和、片岡凜、水崎綾女も出演",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2611828.html",
+      "publishedAt": "2026-12-13T21:30:21.000Z",
+      "summary": "フジテレビ系にて1月13日より放送される松本穂香主演の水10ドラマ『あいまい弁護士 相原舞』の追加キャストとして、眞島秀和、八木勇征、片岡凜、水崎綾女が出演することが決定した。",
       "groups": [
         "乃木坂46"
       ],
@@ -39,8 +17,74 @@
       ],
       "memberMatches": [
         {
-          "name": "新内眞衣",
+          "name": "白石麻衣",
           "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "ca403f8ac2dc4d8c",
+      "title": "松本穂香主演『あいまい弁護士 相原舞』 眞島秀和、八木勇征、片岡凜、水崎綾女の出演決定",
+      "sourceName": "ENCOUNT",
+      "sourceUrl": "https://encount.press/feed/",
+      "articleUrl": "https://encount.press/archives/1115435/",
+      "publishedAt": "2026-12-13T21:30:00.000Z",
+      "summary": "俳優の松本穂香が主演を務め、白石麻衣が共演する2027年1月13日スタートのフジテレビ系連続ドラマ『あいまい弁護士 相原舞』（水曜午後10時）に、眞島秀和、FANTASTICSの八木勇征、片岡凜、水崎綾女の4人が出演する […]",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "白石麻衣",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "9ebe0c527b10d7bb",
+      "title": "日向坂46「ひなくり2026」東京公演を12月13日に再配信！森本茉莉の卒業セレモニーも",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/girls2/701726.html",
+      "publishedAt": "2026-12-13T21:00:39.000Z",
+      "summary": "日向坂46のアリーナツアー「ひなくり2026」の東京公演が、12月13日20時からABEMA PPVでリピート配信される。約4年ぶりに復活したクリスマスライブ「ひなくり」は、兵庫・東京・愛知の3都市を巡る。配信されるのは、12月11日に国立代々木競技場 第一体育館で行わ ... The post 日向坂46「ひなくり2026」東京公演を12月13日に再配信！",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "森本茉莉",
+          "group": "日向坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "1a630aa44302c02c",
+      "title": "坂ノ上茜、AIに翻弄される記者役で主演！潮紗理菜とスクープをめぐり火花『真実生成中』",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/web/701695.html",
+      "publishedAt": "2026-12-13T09:00:37.000Z",
+      "summary": "熊本出身の坂ノ上茜が主演する縦型ショートドラマ『真実生成中』が、12月28日からショートドラマアプリ「BUMP」で独占配信される予定だ。熊本県民テレビの制作で、全30話。主人公のライバル役を潮紗理菜が務め、山本章博も出演する。舞台は熊本のテレビ局。スクープに縁のない報道 ... The post 坂ノ上茜、AIに翻弄される記者役で主演！潮紗理菜とスクープをめ",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "潮紗理菜",
+          "group": "日向坂46",
           "status": "og"
         }
       ]
@@ -172,28 +216,6 @@
           "group": "乃木坂46",
           "status": "active"
         },
-        {
-          "name": "賀喜遥香",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "a807f849d7738684",
-      "title": "乃木坂46賀喜遥香「個展の私はほとんど髪が長いと思います（笑）」初の個展「Heartrium」への思いを語る",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261207-5506790/",
-      "publishedAt": "2026-12-07T12:50:00.000Z",
-      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。12月3日（木）の放送では、2027年1月15日（金）からGALLERY X BY PARCO（渋谷PARCO B1F）で開催される遥香先生初の個展「Heartrium（ハートリウム）」について語りました。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
         {
           "name": "賀喜遥香",
           "group": "乃木坂46",
