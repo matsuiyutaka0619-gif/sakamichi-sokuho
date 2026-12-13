@@ -1,14 +1,36 @@
 {
-  "updatedAt": "2026-12-12T09:41:51.298Z",
+  "updatedAt": "2026-12-13T04:34:26.684Z",
   "articles": [
     {
-      "id": "64ca824d16b7c45c",
-      "title": "中村麗乃、事務所移籍から10か月を回想「向上心があふれた」 乃木坂46の同期“中3組”で食事も",
-      "sourceName": "ENCOUNT",
-      "sourceUrl": "https://encount.press/feed/",
-      "articleUrl": "https://encount.press/archives/1114633/",
-      "publishedAt": "2026-12-12T09:10:00.000Z",
-      "summary": "元乃木坂46で俳優の中村麗乃が、3日スタートのMBS連続ドラマ『ワンフォーオール・オールフォーマーダー』（木曜深夜1時29分）に出演している。自身にとってグループ卒業後、初のドラマ出演。中村は今年2月、乃木坂46のOGが […]",
+      "id": "9d6a34c109410587",
+      "title": "「結構寂しい」「毎年…」元日向坂46富田鈴花が吐露したこれまで過ごした年越しの“リアル”とは",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261212-5520723/",
+      "publishedAt": "2026-12-12T12:30:00.000Z",
+      "summary": "元日向坂46の富田鈴花が、8日に配信されたニッポン放送のビデオポッドキャスト番組『Looopでんき presents 佐藤満春・富田鈴花の2人におまかせ』(毎週火曜18:00～)に出演。今年の年末年始の過ごし方について語った。",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "富田鈴花",
+          "group": "日向坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "f547bb4f8885c201",
+      "title": "街中で乃木坂46元メンバーと偶然すれ違うも…新内眞衣が“声をかけられなかった”理由とは「しかも後輩なんですよ」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261212-5520838/",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "summary": "元乃木坂46の新内眞衣が、8日に配信されたニッポン放送のポッドキャスト番組『新内眞衣のまいどあり』(毎週火曜17:00頃配信)に出演。街中で乃木坂46の元メンバーと偶然すれ違った際のエピソードを明かした。",
       "groups": [
         "乃木坂46"
       ],
@@ -17,25 +39,11 @@
       ],
       "memberMatches": [
         {
-          "name": "中村麗乃",
+          "name": "新内眞衣",
           "group": "乃木坂46",
           "status": "og"
         }
       ]
-    },
-    {
-      "id": "fd844910f7eca2e6",
-      "title": "『Venue101』紅白SPに＝LOVE、EBiDAN、乃木坂46が登場 生放送中に1組が紅白“初出し情報”解禁",
-      "sourceName": "リアルサウンド 音楽",
-      "sourceUrl": "https://realsound.jp/music/feed",
-      "articleUrl": "https://realsound.jp/2026/12/post-2612097.html",
-      "publishedAt": "2026-12-12T05:36:39.000Z",
-      "summary": "音楽番組『Venue101』（NHK総合）の特別版『Venue101 紅白SPECIAL』が、本日12月12日23時より放送される。 番組では、11月13日に行われた『第77回NHK紅白歌合戦』の出場歌手発表会見に登",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "abbebe87f6f5432f",
@@ -62,8 +70,8 @@
     {
       "id": "d0df4df2a91ae5e8",
       "title": "スピッツ草野マサムネ「『だるま』というタイトルになっていたかも…」最新アルバム『kettle』誕生秘話",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261211-5531277/",
       "publishedAt": "2026-12-11T11:00:00.000Z",
       "summary": "グランジ・遠山大輔、潮紗理菜がパーソナリティをつとめるTOKYO FMの生放送ラジオ番組「ＪＡ全農 COUNTDOWN JAPAN」（毎週土曜 13:00～13:53）。12月5日（土）の放送には、スピッツの草野マサムネさん（Vo/Gt）、三輪テツヤさん（Gt）、田村明浩さん（Ba）が登場！ 11月25日（水）にリリースされたアルバム『kettle』について",
@@ -109,35 +117,13 @@
       "sourceName": "Bezzy",
       "sourceUrl": "https://bezzy.jp/feed/",
       "articleUrl": "https://bezzy.jp/2026/12/95710/",
-      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
       "summary": "秋元康総合プロデュースにより、乃木坂46の公式ライバルとして2023年6月に結成されたアイドルグループ、僕が見たかった青空。夜明け前の暗闇や曇り空の向こう側にある美しい景色を信じて、ただひたすらに、真っ直ぐな眼差しで自分たちだけの青春を駆け抜けている彼女たちが、今を懸命に生きるすべての人たちに向けたエールソングを届けてくれた。それが11月18日(水)に発売さ",
       "groups": [
         "乃木坂46"
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "b6a98b8243398846",
-      "title": "相楽伊織、肩出しトップスから美肌チラ見せ！バースデーイベントのショット公開",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/sns/700691.html",
-      "publishedAt": "2026-12-10T12:00:28.000Z",
-      "summary": "タレントで元乃木坂46の相楽伊織が12月7日までに自身のXを更新した。相楽伊織は肩出しトップスに黒のショートパンツとロングブーツを合わせ、美脚際立つ大人可愛いコーデを披露し、「バースデーイベントありがとうございました！めっっちゃ楽しかったし久々の握手会がまったりで良すぎ ... The post 相楽伊織、肩出しトップスから美肌チラ見せ！バースデーイベントの",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "相楽伊織",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
     },
     {
       "id": "6b750e055d4c111b",
@@ -214,20 +200,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "f634fff5a195aec4",
-      "title": "乃木坂46、冬の日本武道館4公演をカラオケルームで生配信 6期生ツアーFINAL、アンダーライブ、大感謝祭",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261206-5498428/",
-      "publishedAt": "2026-12-06T13:42:19.000Z",
-      "summary": "アイドルグループ・乃木坂46が16日から4日間にわたって東京・日本武道館で開催する4公演の模様が、JOYSOUNDの映像視聴サービス「みるハコ」を通じ、全国の対象カラオケルームに生配信される。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "874f3c574d9f0004",
