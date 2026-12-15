@@ -1,47 +1,25 @@
 {
-  "updatedAt": "2026-12-14T14:20:46.606Z",
+  "updatedAt": "2026-12-15T14:01:24.211Z",
   "articles": [
     {
-      "id": "752af9a7b76e147e",
-      "title": "齊藤京子、新曲「いいの、拗ねてみただけ。」配信リリース 2027年冬に1stミニアルバムリリースも",
-      "sourceName": "リアルサウンド 音楽",
-      "sourceUrl": "https://realsound.jp/music/feed",
-      "articleUrl": "https://realsound.jp/2026/12/post-2613568.html",
-      "publishedAt": "2026-12-14T10:40:42.000Z",
-      "summary": "齊藤京子が、新曲「いいの、拗ねてみただけ。」を12月16日に配信リリース。また、同日20時にMVを公開する。 本楽曲は、日向坂46在籍時に発表された齊藤のソロ曲「死んじゃうくらい、抱きしめて。」と同じ布陣で制作されて",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "齊藤京子",
-          "group": "日向坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "9c236302bfcef6eb",
-      "title": "山下美月、写真集サプライズににっこり “激レア”メガネ姿、黒の冬コーデも",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2613735.html",
-      "publishedAt": "2026-12-14T10:20:43.000Z",
-      "summary": "女優の山下美月が自身のInstagramを更新し、冬の一日を振り返る私服ショットを複数枚にわたって公開した。 1枚目は、もこもことしたシャギー素材の黒いコートを羽織り、黄色いカーネーションの花束と白いギフトバッグを手",
+      "id": "7bb1a45d626b3474",
+      "title": "『逃走中』2027年最初の舞台は住民が暮らす“未完成の街” 末澤誠也、川崎桜、木村慧人ら24人参戦",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261215-5548472/",
+      "publishedAt": "2026-12-14T23:50:01.000Z",
+      "summary": "フジテレビ系バラエティ特番『逃走中 ～決別のハンターシティ～』が、1月9日(21:00～23:10)に放送される。",
       "groups": [
         "乃木坂46"
       ],
       "statuses": [
-        "og"
+        "active"
       ],
       "memberMatches": [
         {
-          "name": "山下美月",
+          "name": "川﨑桜",
           "group": "乃木坂46",
-          "status": "og"
+          "status": "active"
         }
       ]
     },
