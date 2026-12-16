@@ -1,11 +1,119 @@
 {
-  "updatedAt": "2026-12-15T14:01:24.211Z",
+  "updatedAt": "2026-12-16T08:39:32.463Z",
   "articles": [
+    {
+      "id": "a695537ada323b66",
+      "title": "一ノ瀬美空、待望のドラマ単独初ヒロインへ 乃木坂46 5期生の躍進と近作について解説",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2615995.html",
+      "publishedAt": "2026-12-16T08:00:59.000Z",
+      "summary": "乃木坂46の一ノ瀬美空がHulu『水車館の殺人』で初の単独ヒロインに抜擢され、俳優業の躍進が目立つ5期生の一人としてさらなる活躍が期待されている。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "一ノ瀬美空",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "444e82d134266321",
+      "title": "日向坂46 四期生出演『ゼンブ・オブ・ワールド』ポスター公開 風間俊介、八嶋智人ら出演",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2615016.html",
+      "publishedAt": "2026-12-15T23:00:53.000Z",
+      "summary": "2027年2月26日に全国公開される、日向坂46の四期生11人が出演する映画『ゼンブ・オブ・ワールド』の本予告とポスタービジュアルが公開。あわせて、風間俊介、八嶋智人、井内悠陽、山本佳志（SHOW-WA）の出演が発表さ",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "6cb7bf5aaa828008",
+      "title": "日向坂46四期生が“行けなかった高校卒業旅行”で全国へ！『ゼンブ・オブ・ワールド』本予告解禁",
+      "sourceName": "Bezzy",
+      "sourceUrl": "https://bezzy.jp/feed/",
+      "articleUrl": "https://bezzy.jp/2026/12/96447/",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "summary": "日向坂46の四期生がメインキャストを務める映画で、2027年2月26日(金)に全国公開される『ゼンブ・オブ・ワールド』の本予告映像とポスタービジュアル、追加キャストが一挙解禁された。 本作は、同じく日向坂46四期生の11人が演技初挑戦で個性豊かな高校生を演じた『ゼンブ・オブ・トーキョー』（2024年）の続編となる青春ロードムービー。公開初週の映画動員ランキン",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "d601075dfa2711a3",
+      "title": "日向坂46四期生 総出演! 日本中を駆け巡るドタバタ青春ロードムービー 『ゼンブ・オブ・ワールド』 予告映像公開",
+      "sourceName": "otocoto",
+      "sourceUrl": "https://otocoto.jp/feed/",
+      "articleUrl": "https://otocoto.jp/news/zenbu_of_world261216/",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "summary": "『ゼンブ・オブ・トーキョー』(2024年公開)に続き、人気アイドルグループ・日向坂46の四期生全員が出演する映画『ゼンブ・オブ・ワールド』。このたび本作の追加キ...",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "a15347eacd3c596f",
+      "title": "ヒロインは一ノ瀬美空! 「館」シリーズ実写映像化第3弾 Huluオリジナル「水車館の殺人」 特報映像公開",
+      "sourceName": "otocoto",
+      "sourceUrl": "https://otocoto.jp/feed/",
+      "articleUrl": "https://otocoto.jp/news/suishakan_261216/",
+      "publishedAt": "2026-12-15T22:00:00.000Z",
+      "summary": "奥智哉と青木崇高の名コンビが帰ってくる! 日本ミステリー界の巨匠・綾辻行人の「館」シリーズ実写化第3弾、Huluオリジナル「水車館の殺人」。このたび本作に、乃木...",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "一ノ瀬美空",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "41f0fab955d57aba",
+      "title": "生駒里奈、初の写真展『瑠璃色の向こう側』を12月25日から開催！写真集の未公開カットも",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/event/701891.html",
+      "publishedAt": "2026-12-15T21:30:52.000Z",
+      "summary": "生駒里奈の初の写真展『瑠璃色の向こう側』が、12月25日（金）から東京・早稲田のhello again galleryで開催される。会場には、デビュー15周年を記念して8月に発売した写真集『ルリカケス』の収録作品に加え、撮影を担当した写真家・青山裕企が選んだ未公開カット ... The post 生駒里奈、初の写真展『瑠璃色の向こう側』を12月25日から開催",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "生駒里奈",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
     {
       "id": "7bb1a45d626b3474",
       "title": "『逃走中』2027年最初の舞台は住民が暮らす“未完成の街” 末澤誠也、川崎桜、木村慧人ら24人参戦",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261215-5548472/",
       "publishedAt": "2026-12-14T23:50:01.000Z",
       "summary": "フジテレビ系バラエティ特番『逃走中 ～決別のハンターシティ～』が、1月9日(21:00～23:10)に放送される。",
@@ -126,28 +234,6 @@
       ]
     },
     {
-      "id": "1a630aa44302c02c",
-      "title": "坂ノ上茜、AIに翻弄される記者役で主演！潮紗理菜とスクープをめぐり火花『真実生成中』",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/web/701695.html",
-      "publishedAt": "2026-12-13T09:00:37.000Z",
-      "summary": "熊本出身の坂ノ上茜が主演する縦型ショートドラマ『真実生成中』が、12月28日からショートドラマアプリ「BUMP」で独占配信される予定だ。熊本県民テレビの制作で、全30話。主人公のライバル役を潮紗理菜が務め、山本章博も出演する。舞台は熊本のテレビ局。スクープに縁のない報道 ... The post 坂ノ上茜、AIに翻弄される記者役で主演！潮紗理菜とスクープをめ",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "潮紗理菜",
-          "group": "日向坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
       "id": "d0df4df2a91ae5e8",
       "title": "スピッツ草野マサムネ「『だるま』というタイトルになっていたかも…」最新アルバム『kettle』誕生秘話",
       "sourceName": "マイナビニュース 芸能",
@@ -191,33 +277,6 @@
       "articleUrl": "https://news.mynavi.jp/article/20261210-5526349/",
       "publishedAt": "2026-12-10T11:50:00.000Z",
       "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。12月3日（木）の放送では、12月2日にリリースされたシングル「君ロス」に収録されている楽曲「不文律」で、遥香先生とともに歌う同期・遠藤さくら先生への思いを語りました。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "遠藤さくら",
-          "group": "乃木坂46",
-          "status": "active"
-        },
-        {
-          "name": "賀喜遥香",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "fb893b6a817cd7af",
-      "title": "賀喜遥香「先輩が大好きだし、乃木坂46が大好き！」同期・遠藤さくらと約3年ぶりの“ユニット曲”に歓喜",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261209-5521269/",
-      "publishedAt": "2026-12-09T11:50:00.000Z",
-      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。12月3日（木）の放送では、12月2日にリリースされた43枚目のシングル「君ロス」に収録されている楽曲「不文律」について語りました。",
       "groups": [
         "乃木坂46"
       ],
@@ -1109,50 +1168,6 @@
           "name": "齊藤京子",
           "group": "日向坂46",
           "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "7421375aab673e93",
-      "title": "間宮祥太朗主演『神のクイズ』新キャストに飯豊まりえ、久保史緒里、中川大輔、瀬戸朝香、光石研ら",
-      "sourceName": "Bezzy",
-      "sourceUrl": "https://bezzy.jp/feed/",
-      "articleUrl": "https://bezzy.jp/2026/10/93113/",
-      "publishedAt": "2026-10-08T22:00:00.000Z",
-      "summary": "12月4日(金)よりPrime Videoで独占配信される間宮祥太朗主演ドラマ『神のクイズ』の追加キャスト7名が解禁された。 本作は、韓国で“見始めたら寝られない”と「神ク中毒」という社会現象を巻き起こした大ヒットドラマ『神のクイズ』を、現代の日本を舞台にリブートした“死因逆算ミステリー”。監督は橋爪駿輝が務め、主演の間宮祥太朗が“神に選ばれた天才”と呼ばれ",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "久保史緒里",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "d6e25a0ba9d4b82a",
-      "title": "「私への評価は作品への評価」櫻坂46・山﨑天が語る俳優業、20代、本当の自分",
-      "sourceName": "Bezzy",
-      "sourceUrl": "https://bezzy.jp/feed/",
-      "articleUrl": "https://bezzy.jp/2026/10/92856/",
-      "publishedAt": "2026-10-08T10:00:00.000Z",
-      "summary": "熱さと冷静さ。櫻坂46がステージで掲げるこの二つを、誰よりも体現しているのは山﨑天なのかもしれない。 アイドル、モデルという肩書きに、今年から本格的に俳優の2文字も加わった。でも素顔は根っからの“面白いこと”好きで、表現の深度だけでなく、周囲を明るくすることにも全力を懸ける。9月28日に誕生日を迎えたばかりの21歳は、それぞれのモードをオートマチックに変化さ",
-      "groups": [
-        "櫻坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山﨑天",
-          "group": "櫻坂46",
-          "status": "active"
         }
       ]
     }
