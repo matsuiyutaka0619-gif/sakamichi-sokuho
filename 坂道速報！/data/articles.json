@@ -1,6 +1,65 @@
 {
-  "updatedAt": "2026-12-17T13:18:27.021Z",
+  "updatedAt": "2026-12-17T22:10:49.216Z",
   "articles": [
+    {
+      "id": "6dbac0fc24d0bac1",
+      "title": "川栄李奈主演ドラマ『騒がしい楽園』に吹越満、戸次重幸、宮本茉由、佐々木美玲ら出演へ",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2617834.html",
+      "publishedAt": "2026-12-17T21:00:56.000Z",
+      "summary": "2027年1月16日からテレビ朝日系で放送がスタートする川栄李奈主演のサタデードラマ10『騒がしい楽園』の追加キャストとして、吹越満、甲本雅裕、戸次重幸、小林涼子、宮本茉由、志田こはく、波岡一喜、佐々木美玲、映美くらら",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐々木美玲",
+          "group": "日向坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "4379c41fee364c1b",
+      "title": "日向坂46松尾桜「みんなにウケたらずっとしゃべっちゃう（笑）」髙橋未来虹も目撃…ライブの楽屋でMCをぶん回す“五期生メンバー”とは？",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261217-5561687/",
+      "publishedAt": "2026-12-17T12:50:00.000Z",
+      "summary": "日向坂46の髙橋未来虹、藤嶌果歩、山下葉留花、松尾桜が週替わりでパーソナリティを務めるTOKYO FMのラジオ番組「ローソン presents 日向坂46のほっとひといき！」（毎週金曜 11:30～11:55）。この番組は、ランチ前に「ほっ」とするような“癒やし”の時間をお届けすることを目指していますが、たまに（？）脱線してしまう番組です。12月4日（金）の",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "髙橋未来虹",
+          "group": "日向坂46",
+          "status": "active"
+        },
+        {
+          "name": "藤嶌果歩",
+          "group": "日向坂46",
+          "status": "active"
+        },
+        {
+          "name": "山下葉留花",
+          "group": "日向坂46",
+          "status": "active"
+        },
+        {
+          "name": "松尾桜",
+          "group": "日向坂46",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "f7afb452046128b0",
       "title": "与田祐希×吉川愛×菊地姫奈『ガチャ-廻世界-』欲望と恐怖が連鎖する本予告解禁、場面写真8点も",
