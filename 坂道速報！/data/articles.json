@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T05:22:39.500Z",
+  "updatedAt": "2026-12-19T12:22:36.893Z",
   "articles": [
     {
-      "id": "19d7ae9b823df5cf",
-      "title": "乃木坂46伊藤理々杏、涙の卒業セレモニー「私のアイドル人生、まったく間違っていなかった」",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612190000587.html",
-      "publishedAt": "2026-12-19T05:05:44.000Z",
-      "summary": "乃木坂46伊藤理々杏（24）の卒業セレモニーが18日、東京・日本武道館で行われた「乃木坂46 43rdSGアンダーライブ」内で開催された。 ライブは伊藤と岩本蓮加のダブルセンターによる3期生楽曲「三番目の風」からスタート。曲中、伊藤が「…",
+      "id": "54e58097b54a3fd4",
+      "title": "実写映画『SHIROBAKO』主演に賀喜遥香 共演に遠藤さくら×筒井あやめ×中西アルノ×井上和",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2621020.html",
+      "publishedAt": "2026-12-19T12:00:22.000Z",
+      "summary": "実写映画『SHIROBAKO』のメインキャストが乃木坂46の5人に決定。主演を賀喜遥香が務め、遠藤さくら、筒井あやめ、中西アルノ、井上和が共演する。 『SHIROBAKO』は、P.A.WORKSが制作し、水島努が監督",
       "groups": [
         "乃木坂46"
       ],
@@ -17,25 +17,40 @@
       ],
       "memberMatches": [
         {
-          "name": "伊藤理々杏",
+          "name": "遠藤さくら",
           "group": "乃木坂46",
           "status": "active"
         },
         {
-          "name": "岩本蓮加",
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "筒井あやめ",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "井上和",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "中西アルノ",
           "group": "乃木坂46",
           "status": "active"
         }
       ]
     },
     {
-      "id": "785d4a519a268b92",
-      "title": "乃木坂46岡本姫奈、高校時代に着用したバレエドレス姿披露 1st写真集の特典21種を一挙公開",
+      "id": "81a093591cfe394f",
+      "title": "乃木坂46賀喜遥香、実写映画『SHIROBAKO』で主演「ものすごく大きなプレッシャー」 遠藤さくらら4人も出演",
       "sourceName": "ENCOUNT",
       "sourceUrl": "https://encount.press/feed/",
-      "articleUrl": "https://encount.press/archives/1118754/",
-      "publishedAt": "2026-12-19T03:00:00.000Z",
-      "summary": "アイドルグループ・乃木坂46の岡本姫奈が2027年2月2日に発売する1st写真集『運命のふりをして』（ワニブックス）の書店別特典ポスター3種とポストカード18種の絵柄が19日に公開された。2027年2月2日発売の1st写 […]",
+      "articleUrl": "https://encount.press/archives/1118656/",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "summary": "アイドルグループ・乃木坂46の賀喜遥香が、2027年4月23日公開の実写映画『SHIROBAKO』（東映ビデオ）で主演を務めることが19日、発表された。同じく乃木坂46の遠藤さくら、筒井あやめ、中西アルノ、井上和の出演も […]",
       "groups": [
         "乃木坂46"
       ],
@@ -44,7 +59,69 @@
       ],
       "memberMatches": [
         {
-          "name": "岡本姫奈",
+          "name": "遠藤さくら",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "筒井あやめ",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "井上和",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "中西アルノ",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "eef23edb88ed4218",
+      "title": "実写映画『SHIROBAKO』主演は賀喜遥香、乃木坂46の5人をメインキャストに迎え4月23日公開",
+      "sourceName": "Bezzy",
+      "sourceUrl": "https://bezzy.jp/feed/",
+      "articleUrl": "https://bezzy.jp/2026/12/96649/",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "summary": "乃木坂46の賀喜遥香、遠藤さくら、筒井あやめ、中西アルノ、井上和の5人がメインキャストとして出演する映画『SHIROBAKO』が2027年4月23日(金)に全国公開されることが決定した。 本作は、2014年10月から2015年3月まで全24話が放送されたオリジナルTVアニメ『SHIROBAKO』の実写映画。水島努が監督を手がけたアニメ版は、アニメーション制作",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "遠藤さくら",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "筒井あやめ",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "井上和",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "中西アルノ",
           "group": "乃木坂46",
           "status": "active"
         }
@@ -246,8 +323,8 @@
     {
       "id": "2689ccabde8424ef",
       "title": "大塚 愛「新旧いろんなアルバムをごちゃ混ぜに」デビュー23周年ライブの選曲に込めた思いとは？",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261218-5566392/",
       "publishedAt": "2026-12-18T11:00:00.000Z",
       "summary": "山崎怜奈（れなち）がパーソナリティを務めるTOKYO FMのラジオ番組「山崎怜奈の誰かに話したかったこと。（ダレハナ）」（毎週月曜～木曜13:00～14:55）。 ※れなちがお休みの期間は、森音朱里（月曜・火曜）と潮紗理菜（水曜・木曜）が、代演パーソナリティを担当しています。 12月14日（月）の放送には、シンガーソングライターの大塚 愛さんがゲストに登場！",
@@ -274,8 +351,8 @@
     {
       "id": "70ff1cc809c2d87a",
       "title": "「周りと比べるのはNG」京大卒・櫻坂46勝又春が実践していた、受験勉強で自信をなくしたときの“自分に甘々なメンタル術”",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261218-5566388/",
       "publishedAt": "2026-12-18T11:00:00.000Z",
       "summary": "ラジオの中の学校、TOKYO FMの番組「SCHOOL OF LOCK!」（月曜～木曜 22:00～23:55／金曜 22:00～22:55）。全国の受験生を全力で応援するコーナー「応援部 supported by カロリーメイト」（毎週金曜 22:07頃～）では、パーソナリティのアンジー校長（アンジェリーナ1/3・Gacharic Spin）と、たんぼ教頭",
@@ -296,8 +373,8 @@
     {
       "id": "55b8dda00e4a2f7e",
       "title": "現在6位・白石麻衣「今のままだと99％くらいクビ」 ゴチ最終戦で残り1％の可能性に懸ける「失いたくない」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261218-5565915/",
       "publishedAt": "2026-12-18T10:09:32.000Z",
       "summary": "「今のままだと99％くらいクビで、残りの1％に懸けて1位を取りにいきたいと思っています」――日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SP(24日18:30～22:54)で行われるゴチ最終戦を前に、現在6位の白石麻衣が、クビ回避への決意とゴチへの愛着を語った。",
@@ -1309,28 +1386,6 @@
         {
           "name": "小田倉麗奈",
           "group": "櫻坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "fe61d11b186dfe30",
-      "title": "佐倉綾音×乃木坂46・井上和が『楽園追放 心のレゾナンス』主題歌歌唱、作詞作曲はTeddyLoid",
-      "sourceName": "Bezzy",
-      "sourceUrl": "https://bezzy.jp/feed/",
-      "articleUrl": "https://bezzy.jp/2026/10/93476/",
-      "publishedAt": "2026-10-13T13:00:00.000Z",
-      "summary": "音楽プロデューサー・TeddyLoid×声優・佐倉綾音×乃木坂46・井上和のコラボ楽曲「Beyond the Night」が11月11日(水)にソニー・ミュージックエンタテインメント内レーベル“Echoes”より配信リリースされることが決定。同曲が11月13日(金)公開の映画『楽園追放 心のレゾナンス』の主題歌に起用され、11月18日(水)にCD発売されるこ",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "井上和",
-          "group": "乃木坂46",
           "status": "active"
         }
       ]
