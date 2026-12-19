@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:06:31.121Z",
+  "updatedAt": "2026-12-19T05:22:39.501Z",
   "sources": [
     {
       "source": "日刊スポーツ 芸能",
@@ -75,9 +75,8 @@
     },
     {
       "source": "Bezzy",
-      "count": 0,
-      "ok": false,
-      "error": "fetch failed"
+      "count": 300,
+      "ok": true
     },
     {
       "source": "otocoto",
@@ -96,15 +95,13 @@
     },
     {
       "source": "WWSチャンネル",
-      "count": 0,
-      "ok": false,
-      "error": "fetch failed"
+      "count": 50,
+      "ok": true
     },
     {
       "source": "Edge Line",
-      "count": 0,
-      "ok": false,
-      "error": "fetch failed"
+      "count": 10,
+      "ok": true
     }
   ]
 }
