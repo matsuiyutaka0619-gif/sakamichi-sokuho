@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-19T12:22:36.893Z",
+  "updatedAt": "2026-12-19T21:25:57.742Z",
   "articles": [
+    {
+      "id": "648b4643cd12d2ee",
+      "title": "今年結婚で注目を集めた中村橋之助・能條愛未夫妻、互いに結婚後の変化も 来春には第一子が誕生予定",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261220-5560762/",
+      "publishedAt": "2026-12-19T20:00:00.000Z",
+      "summary": "歌舞伎俳優の中村橋之助・能條愛未夫妻が、22日に放送されるテレビ朝日系トーク番組『徹子の部屋』(毎週月～金曜13:00～)に出演する。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "能條愛未",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
     {
       "id": "54e58097b54a3fd4",
       "title": "実写映画『SHIROBAKO』主演に賀喜遥香 共演に遠藤さくら×筒井あやめ×中西アルノ×井上和",
@@ -124,6 +146,34 @@
           "name": "中西アルノ",
           "group": "乃木坂46",
           "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "61eceb9efd454751",
+      "title": "大塚 愛「誰も聴いてくれてない（笑）」大ヒット曲「さくらんぼ」のアウトロに隠された“謎の歌詞”とは？",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261219-5571444/",
+      "publishedAt": "2026-12-19T11:50:00.000Z",
+      "summary": "山崎怜奈（れなち）がパーソナリティを務めるTOKYO FMのラジオ番組「山崎怜奈の誰かに話したかったこと。（ダレハナ）」（毎週月曜～木曜13:00～14:55）。 ※れなちがお休みの期間は、森音朱里（月曜・火曜）と潮紗理菜（水曜・木曜）が、代演パーソナリティを担当しています。 12月14日（月）の放送には、シンガーソングライターの大塚 愛さんがゲストに登場！",
+      "groups": [
+        "乃木坂46",
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "山崎怜奈",
+          "group": "乃木坂46",
+          "status": "og"
+        },
+        {
+          "name": "潮紗理菜",
+          "group": "日向坂46",
+          "status": "og"
         }
       ]
     },
@@ -259,8 +309,8 @@
     {
       "id": "2ea0a87fa9c013d2",
       "title": "日向坂46髙橋未来虹「関西圏の余裕を感じた（笑）」小坂菜緒の“何気ない一言”に思わず赤面!?",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261218-5566737/",
       "publishedAt": "2026-12-18T12:50:00.000Z",
       "summary": "日向坂46の髙橋未来虹、藤嶌果歩、山下葉留花、松尾桜が週替わりでパーソナリティを務めるTOKYO FMのラジオ番組「ローソン presents 日向坂46のほっとひといき！」（毎週金曜 11:30～11:55）。この番組は、ランチ前に「ほっ」とするような“癒やし”の時間をお届けすることを目指していますが、たまに（？）脱線してしまう番組です。今回の放送では、1",
@@ -295,28 +345,6 @@
           "name": "松尾桜",
           "group": "日向坂46",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "067af54d3f99d195",
-      "title": "友人の結婚式で8年ぶりに元カレと再会した27歳男性 酒に酔った相手から「別れたことを後悔している」と告げられ…再び芽生えた恋心に新内眞衣が伝えた言葉とは",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261218-5564915/",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "summary": "学生時代の友人の結婚式で、8年ぶりに元恋人と再会した27歳の男性。酒に酔った相手から思いもよらぬ言葉をかけられたことで、かつての恋心がよみがえってしまったという。15日に配信されたニッポン放送のポッドキャスト番組『新内眞衣のまいどあり』(毎週火曜17:00頃配信)で、元乃木坂46の新内眞衣が男性からの恋愛相談に応じた。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "新内眞衣",
-          "group": "乃木坂46",
-          "status": "og"
         }
       ]
     },
