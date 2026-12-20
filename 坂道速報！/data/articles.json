@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-19T21:25:57.742Z",
+  "updatedAt": "2026-12-20T05:12:19.453Z",
   "articles": [
+    {
+      "id": "812de5cf4b9914ff",
+      "title": "【レポート】乃木坂46、武道館4DAYSを＜大感謝祭＞で締めくくり。「来年も乃木坂46一色にします！」",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1111265",
+      "publishedAt": "2026-12-20T04:56:40.000Z",
+      "summary": "＜乃木坂46大感謝祭2026＞が12月19日、東京・日本武道館にて開催された。オフィシャルからのレポートをお届けする。 ◆ライブ写真 ＜乃木坂46 大感謝祭＞は過去2014年、2024年に行われた、乃木坂46を応援してくれるファンへ向けての感謝の気持ちを込めたイベントの第3弾。12月16日の＜6期生全国ツアー2026FINAL!＞、17日＆18日の＜43rd",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active",
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "伊藤理々杏",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "岩本蓮加",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "梅澤美波",
+          "group": "乃木坂46",
+          "status": "og"
+        },
+        {
+          "name": "遠藤さくら",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "筒井あやめ",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "林瑠奈",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "池田瑛紗",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "一ノ瀬美空",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "井上和",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "岡本姫奈",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "小川彩",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "菅原咲月",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "中西アルノ",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "648b4643cd12d2ee",
       "title": "今年結婚で注目を集めた中村橋之助・能條愛未夫妻、互いに結婚後の変化も 来春には第一子が誕生予定",
@@ -31,48 +119,6 @@
       "articleUrl": "https://realsound.jp/movie/2026/12/post-2621020.html",
       "publishedAt": "2026-12-19T12:00:22.000Z",
       "summary": "実写映画『SHIROBAKO』のメインキャストが乃木坂46の5人に決定。主演を賀喜遥香が務め、遠藤さくら、筒井あやめ、中西アルノ、井上和が共演する。 『SHIROBAKO』は、P.A.WORKSが制作し、水島努が監督",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "遠藤さくら",
-          "group": "乃木坂46",
-          "status": "active"
-        },
-        {
-          "name": "賀喜遥香",
-          "group": "乃木坂46",
-          "status": "active"
-        },
-        {
-          "name": "筒井あやめ",
-          "group": "乃木坂46",
-          "status": "active"
-        },
-        {
-          "name": "井上和",
-          "group": "乃木坂46",
-          "status": "active"
-        },
-        {
-          "name": "中西アルノ",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "81a093591cfe394f",
-      "title": "乃木坂46賀喜遥香、実写映画『SHIROBAKO』で主演「ものすごく大きなプレッシャー」 遠藤さくらら4人も出演",
-      "sourceName": "ENCOUNT",
-      "sourceUrl": "https://encount.press/feed/",
-      "articleUrl": "https://encount.press/archives/1118656/",
-      "publishedAt": "2026-12-19T12:00:00.000Z",
-      "summary": "アイドルグループ・乃木坂46の賀喜遥香が、2027年4月23日公開の実写映画『SHIROBAKO』（東映ビデオ）で主演を務めることが19日、発表された。同じく乃木坂46の遠藤さくら、筒井あやめ、中西アルノ、井上和の出演も […]",
       "groups": [
         "乃木坂46"
       ],
@@ -500,20 +546,6 @@
           "status": "og"
         }
       ]
-    },
-    {
-      "id": "e133f24d796b3d31",
-      "title": "『乃木坂46 6期生全国ツアー2026』日本武道館で最終公演公式レポート！「ツアーの集大成」",
-      "sourceName": "Edge Line",
-      "sourceUrl": "https://www.edgeline-tokyo.com/feed",
-      "articleUrl": "https://www.edgeline-tokyo.com/entertainment/209905",
-      "publishedAt": "2026-12-16T15:15:47.000Z",
-      "summary": "アイドルグループ『乃木坂46』の6期生が12月16日に東京・日本武道館で初の単独全国ツアー『乃木坂46 6期生全国ツアー2026』の最終公演を開催した。 以下、公式レポート部分。 このツアーは10月26日の神奈川・...",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "6cb7bf5aaa828008",
