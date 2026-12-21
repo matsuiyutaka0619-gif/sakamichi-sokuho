@@ -1,6 +1,99 @@
 {
-  "updatedAt": "2026-12-21T05:49:01.464Z",
+  "updatedAt": "2026-12-21T15:38:12.464Z",
   "articles": [
+    {
+      "id": "21b4119eed909d53",
+      "title": "【動画】青学アナウンス研究会・佐藤楓さん、 寺田桃花さんクリスマスハイタッチフェスタをレポート！",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/town_spot/703559.html",
+      "publishedAt": "2026-12-21T10:45:53.000Z",
+      "summary": "12月20日、東京代々木にある、国立オリンピック記念青少年総合センター大ホールにてチャリティーイベント「クリスマスハイタッチフェスタ」(HUG CHARITY CHRISTMAS LIVE)が開催されている。青山学院大学アナウンス研究会の佐藤楓さん、寺田桃花さんが会場内 ... The post 【動画】青学アナウンス研究会・佐藤楓さん、 寺田桃花さんクリス",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐藤楓",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "aa4b84cfd90ed9e4",
+      "title": "佐々木美玲が“オフショル”サンタコスを披露 東村芽依のクリスマスパーティーにゲスト出演",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2622973.html",
+      "publishedAt": "2026-12-21T09:40:35.000Z",
+      "summary": "元日向坂46で、俳優として活動する佐々木美玲が、自身のInstagramを更新し、12月19日に出演したクリスマスイベントのオフショットをまとめて公開している。 今回のイベントは、同じく元日向坂46の東村芽依が主催・",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐々木美玲",
+          "group": "日向坂46",
+          "status": "og"
+        },
+        {
+          "name": "東村芽依",
+          "group": "日向坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "3467393ba90da445",
+      "title": "乃木坂46川崎桜、10年間のフィギュア経験がアイドル活動の原点に 骨折でライブに立てず気づいた“表現の力”「こんなに人に力を与えることができる存在なんだ」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261221-5579755/",
+      "publishedAt": "2026-12-21T09:00:00.000Z",
+      "summary": "約10年間にわたってフィギュアスケートに打ち込み、フジテレビ系フィギュアスケートのスペシャルサポーターも務める乃木坂46の川崎桜(※崎は「立つ崎」)。25日に開幕する『全日本フィギュアスケート選手権』を盛り上げる4夜連続のミニドラマ『フレンチ オン アイス～聖夜のLevel4～』(21日～24日24:15～24:25 ※関東地区ほか)では、個性豊かなシェフた",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "川﨑桜",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "0be7b8762aa7dcc1",
+      "title": "影山優佳「身の引き締まるお仕事でした」 “大人ダーク”なオフショット",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2622963.html",
+      "publishedAt": "2026-12-21T08:20:54.000Z",
+      "summary": "影山優佳が12月20日にInstagramを更新し、オフショットを投稿した。 影山は「『cyan issue 47 winter 2026』本日発売日でございます☺︎」と題しながら、ビューティ＆カルチャー誌『cyan",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "影山優佳",
+          "group": "日向坂46",
+          "status": "og"
+        }
+      ]
+    },
     {
       "id": "282f1f085c6e88f5",
       "title": "タイムリミットがあるから感情的になれる、日向坂46のアオハル全開な『アーカイブ』ジャケ写公開",
@@ -126,8 +219,8 @@
     {
       "id": "7d828cee4c930209",
       "title": "大塚 愛「値下がったわけではないです」2005年のシングル「黒毛和牛上塩タン焼680円」タイトル秘話を明かす",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261220-5575591/",
       "publishedAt": "2026-12-20T08:00:00.000Z",
       "summary": "山崎怜奈（れなち）がパーソナリティを務めるTOKYO FMのラジオ番組「山崎怜奈の誰かに話したかったこと。（ダレハナ）」（毎週月曜～木曜13:00～14:55）。 ※れなちがお休みの期間は、森音朱里（月曜・火曜）と潮紗理菜（水曜・木曜）が、代演パーソナリティを担当しています。 12月14日（月）の放送には、シンガーソングライターの大塚 愛さんがゲストに登場！",
@@ -154,8 +247,8 @@
     {
       "id": "648b4643cd12d2ee",
       "title": "今年結婚で注目を集めた中村橋之助・能條愛未夫妻、互いに結婚後の変化も 来春には第一子が誕生予定",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261220-5560762/",
       "publishedAt": "2026-12-19T20:00:00.000Z",
       "summary": "歌舞伎俳優の中村橋之助・能條愛未夫妻が、22日に放送されるテレビ朝日系トーク番組『徹子の部屋』(毎週月～金曜13:00～)に出演する。",
@@ -284,28 +377,6 @@
           "name": "潮紗理菜",
           "group": "日向坂46",
           "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "fb14e1b9c28a05df",
-      "title": "乃木坂46・伊藤理々杏、日本武道館で卒業セレモニー！「こんなにキラキラしたアイドルになれました！」",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/girls2/703459.html",
-      "publishedAt": "2026-12-18T23:00:58.000Z",
-      "summary": "『乃木坂46 43rdSG アンダーライブ』が12月17日、18日に東京・日本武道館にて開催された。本公演は12月2日にリリースされた乃木坂46の43rdシングル『君ロス』に収録のアンダー楽曲「編集」歌唱メンバー15名によるもので、グループの卒業を発表している３期生・伊 ... The post 乃木坂46・伊藤理々杏、日本武道館で卒業セレモニー！「こんなに",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "伊藤理々杏",
-          "group": "乃木坂46",
-          "status": "active"
         }
       ]
     },
