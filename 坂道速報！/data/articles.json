@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-20T21:41:51.481Z",
+  "updatedAt": "2026-12-21T05:49:01.464Z",
   "articles": [
+    {
+      "id": "282f1f085c6e88f5",
+      "title": "タイムリミットがあるから感情的になれる、日向坂46のアオハル全開な『アーカイブ』ジャケ写公開",
+      "sourceName": "Bezzy",
+      "sourceUrl": "https://bezzy.jp/feed/",
+      "articleUrl": "https://bezzy.jp/2026/12/97422/",
+      "publishedAt": "2026-12-21T03:10:00.000Z",
+      "summary": "2027年1月20日(水)に発売される日向坂46の19thシングル『アーカイブ』のジャケット写真が公開された。 五期生・大野愛実が表題曲のセンターを務める今作のジャケットのテーマは「A New Youth-新しい青春-」。現在オーディション進行中の青葉坂46に関する取材の際、大野は坂道グループの魅力について「初めて出会った時からいつか別れてしまうという事実を",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "大野愛実",
+          "group": "日向坂46",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "1c1ce49026a01961",
       "title": "山下美月、スリット入りの黒ワンピに赤リップ！資生堂のホリデーパーティーで大人の装い",
@@ -18,28 +40,6 @@
       "memberMatches": [
         {
           "name": "山下美月",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "da4bc98ce954fcfb",
-      "title": "『あいまい弁護士 相原舞』浅野ゆう子が白石麻衣の母役に ポップなポスタービジュアルも",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2621235.html",
-      "publishedAt": "2026-12-20T21:00:52.000Z",
-      "summary": "2027年1月13日よりフジテレビ系で放送がスタートする松本穂香主演ドラマ『あいまい弁護士 相原舞』のポスタービジュアルが公開され、新たに浅野ゆう子、手塚とおる、ふせえり、ふかわりょう、天野はなの出演が発表された。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "白石麻衣",
           "group": "乃木坂46",
           "status": "og"
         }
@@ -69,28 +69,6 @@
         {
           "name": "長濱ねる",
           "group": "櫻坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "f553cb67b823b3e3",
-      "title": "松本穂香主演ドラマ、ポスター撮影はかが屋・加賀翔 追加キャストに浅野ゆう子ら決定",
-      "sourceName": "ENCOUNT",
-      "sourceUrl": "https://encount.press/feed/",
-      "articleUrl": "https://encount.press/archives/1120091/",
-      "publishedAt": "2026-12-20T21:00:00.000Z",
-      "summary": "俳優の松本穂香が主演を務め、白石麻衣が共演する2027年1月13日スタートのフジテレビ系連続ドラマ『あいまい弁護士 相原舞』（水曜午後10時）に、浅野ゆう子、手塚とおる、ふせえり、ふかわりょう、天野はなの5人が出演するこ […]",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "白石麻衣",
-          "group": "乃木坂46",
           "status": "og"
         }
       ]
@@ -326,69 +304,6 @@
       "memberMatches": [
         {
           "name": "伊藤理々杏",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "637cc2bd76413d21",
-      "title": "櫻坂46、小田倉麗奈が座長の「16th Single BACKS LIVE!!」開催！14人で全曲BACKSナンバーを披露",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/girls2/703443.html",
-      "publishedAt": "2026-12-18T21:30:25.000Z",
-      "summary": "櫻坂46の16thシングル『愛MUST BE』のBACKSメンバーによる単独ライブ『16th Single BACKS LIVE!!』が、12月15〜16日に神奈川・ぴあアリーナMMで実施された。櫻坂46が『BACKS LIVE!!』を実施するのは、今年9月に東京・TO ... The post 櫻坂46、小田倉麗奈が座長の「16th Single BACK",
-      "groups": [
-        "櫻坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "小田倉麗奈",
-          "group": "櫻坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "b7bf9721146c5211",
-      "title": "乃木坂46・6期生、11人で初の日本武道館単独公演！全国6か所11公演を完走",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/girls2/703436.html",
-      "publishedAt": "2026-12-18T21:05:48.000Z",
-      "summary": "乃木坂46 6期生による初の単独全国ツアー『乃木坂46 6期生全国ツアー2026』の最終公演が12月16日、東京・日本武道館で開催された。このツアーは10月26日の神奈川・KT Zepp Yokohamaを皮切りに、これまで全国5都市のZepp会場で行われてきたツアーが ... The post 乃木坂46・6期生、11人で初の日本武道館単独公演！全国6か所",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "632bb78039807442",
-      "title": "『乃木坂46 43rdSG アンダーライブ』＆伊藤理々杏卒業セレモニー！岩本蓮加「覚悟を決めてこの場所に」【公式レポート】",
-      "sourceName": "Edge Line",
-      "sourceUrl": "https://www.edgeline-tokyo.com/feed",
-      "articleUrl": "https://www.edgeline-tokyo.com/entertainment/210122",
-      "publishedAt": "2026-12-18T14:42:16.000Z",
-      "summary": "『乃木坂46 43rdSG アンダーライブ』が12月17日と12月18日に東京・日本武道館で開催された。 以下、公式レポート部分。 本公演は12月2日にリリースされた乃木坂46の43rdシングル『君ロス』に収録のア...",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "伊藤理々杏",
-          "group": "乃木坂46",
-          "status": "active"
-        },
-        {
-          "name": "岩本蓮加",
           "group": "乃木坂46",
           "status": "active"
         }
