@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:38:12.464Z",
+  "updatedAt": "2026-12-22T00:43:26.151Z",
   "articles": [
     {
       "id": "21b4119eed909d53",
@@ -24,33 +24,6 @@
       ]
     },
     {
-      "id": "aa4b84cfd90ed9e4",
-      "title": "佐々木美玲が“オフショル”サンタコスを披露 東村芽依のクリスマスパーティーにゲスト出演",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2622973.html",
-      "publishedAt": "2026-12-21T09:40:35.000Z",
-      "summary": "元日向坂46で、俳優として活動する佐々木美玲が、自身のInstagramを更新し、12月19日に出演したクリスマスイベントのオフショットをまとめて公開している。 今回のイベントは、同じく元日向坂46の東村芽依が主催・",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐々木美玲",
-          "group": "日向坂46",
-          "status": "og"
-        },
-        {
-          "name": "東村芽依",
-          "group": "日向坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
       "id": "3467393ba90da445",
       "title": "乃木坂46川崎桜、10年間のフィギュア経験がアイドル活動の原点に 骨折でライブに立てず気づいた“表現の力”「こんなに人に力を与えることができる存在なんだ」",
       "sourceName": "マイナビニュース エンタメ",
@@ -69,28 +42,6 @@
           "name": "川﨑桜",
           "group": "乃木坂46",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "0be7b8762aa7dcc1",
-      "title": "影山優佳「身の引き締まるお仕事でした」 “大人ダーク”なオフショット",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2622963.html",
-      "publishedAt": "2026-12-21T08:20:54.000Z",
-      "summary": "影山優佳が12月20日にInstagramを更新し、オフショットを投稿した。 影山は「『cyan issue 47 winter 2026』本日発売日でございます☺︎」と題しながら、ビューティ＆カルチャー誌『cyan",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "影山優佳",
-          "group": "日向坂46",
-          "status": "og"
         }
       ]
     },
