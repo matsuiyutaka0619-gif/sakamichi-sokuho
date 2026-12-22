@@ -1,6 +1,160 @@
 {
-  "updatedAt": "2026-12-22T00:43:26.151Z",
+  "updatedAt": "2026-12-22T14:13:35.439Z",
   "articles": [
+    {
+      "id": "e15a271f3c79212b",
+      "title": "日向坂46「ひなこい」が映画『ゼンブ・オブ・ワールド』とコラボ！四期生11人と旅する新ストーリーも",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/girls2/704020.html",
+      "publishedAt": "2026-12-22T12:50:05.000Z",
+      "summary": "日向坂46の公式ゲームアプリ「ひなこい」と、2027年2月26日公開の映画『ゼンブ・オブ・ワールド』のコラボが決定した。正源司陽子が主演し、日向坂46四期生11人が出演する同作は、2024年公開の『ゼンブ・オブ・トーキョー』の続編。ゲームでは映画の公開前と公開後に、それ ... The post 日向坂46「ひなこい」が映画『ゼンブ・オブ・ワールド』とコラボ",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "正源司陽子",
+          "group": "日向坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "74e6a56c22caa694",
+      "title": "中村橋之助、プロポーズすることを家族に伝えると…三田寛子の「らしい一面」を明かす",
+      "sourceName": "日刊スポーツ 芸能",
+      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612220002009.html",
+      "publishedAt": "2026-12-22T11:30:54.000Z",
+      "summary": "歌舞伎俳優中村橋之助（30）が22日、テレビ朝日系「徹子の部屋」（月～金曜午後1時）に、4月に結婚した元乃木坂46の能條愛未（32）と出演。プロポーズすることを家族に伝えた時のことを明かした。 家族へプロポーズをすることを伝えた時のこと…",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "能條愛未",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "3454342da599f78e",
+      "title": "矢部浩之「ひどいもんですよ」ゴチ最終戦直前、増田貴久＆白石麻衣からまさかのお願い「負けてもらえませんか?」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261222-5585906/",
+      "publishedAt": "2026-12-22T10:11:53.000Z",
+      "summary": "「なんか正論言うてくるんですよね」――ナインティナインの矢部浩之が、日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SP(24日18:30～)で放送される「ゴチになります!27」の最終戦を前に、増田貴久と白石麻衣から受けたまさかのお願いを明かした。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "白石麻衣",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "6f0fa816ab604a58",
+      "title": "莉子、矢吹奈子、香音、丹生明里ら8人が“沼恋”の主人公に 『私はヒロインになれない』ドラマ化",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261222-5581893/",
+      "publishedAt": "2026-12-22T03:00:00.000Z",
+      "summary": "莉子、矢吹奈子、香音、星野奈緒、水戸由菜、丹生明里、奈月セナ、帆純まひろが、フジテレビの動画配信サービス・FODのオリジナルドラマ『私はヒロインになれない』(2027年2月14日20:00～独占配信、全8話)で、それぞれ主人公を演じる。",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "丹生明里",
+          "group": "日向坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "84e8182b5bc35567",
+      "title": "窪塚愛流が「兄貴」と慕う先輩俳優とは「尊敬してる」 『MOGURA』で演じる役柄ともリンク「心からの芝居ができた」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261222-5584232/",
+      "publishedAt": "2026-12-22T02:56:23.000Z",
+      "summary": "ABEMAオリジナルドラマ『警視庁麻薬取締課 MOGURA −黒トクリュウ潜入捜査−』(12月23日配信開始)の配信直前プレミアイベントがこのほど行われ、Pxrge Trxxxper、般若、窪塚愛流、清宮レイ、Jin Dogg、吉村界人、池内博之が登壇した。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "清宮レイ",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "547c2b6c6b6fadfc",
+      "title": "乃木坂46・池田瑛紗、レザー姿で憧れのバイクと撮影！『EX大衆』表紙＆巻頭を飾る",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/girls2/703780.html",
+      "publishedAt": "2026-12-22T01:00:38.000Z",
+      "summary": "乃木坂46の池田瑛紗が、12月15日発売の『EX大衆』2027年1・2月合併号（双葉社）の表紙と巻頭グラビアに登場した。撮影のテーマは「憧れの自分」。大きなマフラーに顔をうずめる愛らしいカットに加え、レザーのトップスとグローブを身につけ、バイクを前にクールな表情を見せる ... The post 乃木坂46・池田瑛紗、レザー姿で憧れのバイクと撮影！『EX大衆",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "池田瑛紗",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "240f9b1d5ad6a2de",
+      "title": "元乃木坂46佐藤楓、初フルマラソンで6時間切り！ホノルルの海辺で完走メダル手に笑顔",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/sns/705449.html",
+      "publishedAt": "2026-12-21T12:45:46.000Z",
+      "summary": "乃木坂46の元メンバーの佐藤 楓が12月22日までに自身のInstagramを更新した。佐藤楓は白のキャップとTシャツにボルドーのランニングショーツを合わせ、完走メダルを頬に寄せたショットを披露し、「ホノルルマラソン無事完走できました！初めてのフルマラソンでしたが最初の ... The post 元乃木坂46佐藤楓、初フルマラソンで6時間切り！ホノルルの海辺",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐藤楓",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
     {
       "id": "21b4119eed909d53",
       "title": "【動画】青学アナウンス研究会・佐藤楓さん、 寺田桃花さんクリスマスハイタッチフェスタをレポート！",
@@ -26,8 +180,8 @@
     {
       "id": "3467393ba90da445",
       "title": "乃木坂46川崎桜、10年間のフィギュア経験がアイドル活動の原点に 骨折でライブに立てず気づいた“表現の力”「こんなに人に力を与えることができる存在なんだ」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261221-5579755/",
       "publishedAt": "2026-12-21T09:00:00.000Z",
       "summary": "約10年間にわたってフィギュアスケートに打ち込み、フジテレビ系フィギュアスケートのスペシャルサポーターも務める乃木坂46の川崎桜(※崎は「立つ崎」)。25日に開幕する『全日本フィギュアスケート選手権』を盛り上げる4夜連続のミニドラマ『フレンチ オン アイス～聖夜のLevel4～』(21日～24日24:15～24:25 ※関東地区ほか)では、個性豊かなシェフた",
@@ -97,56 +251,6 @@
       "articleUrl": "https://www.wws-channel.com/fashion2/703703.html",
       "publishedAt": "2026-12-20T21:00:12.000Z",
       "summary": "長濱ねるが12月17日、資生堂銀座本店で行われた「SHISEIDO THE STORE BEAUTY NIGHT PARTY 2026」に来場し、淡いベージュのノースリーブドレス姿を披露した。すとんと落ちるシルエットのドレスには、細い糸が交差するような模様と、光を受けて ... The post 長濱ねる、きらめくベージュのシアードレスで銀座に登場！資生堂の",
-      "groups": [
-        "日向坂46",
-        "櫻坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "長濱ねる",
-          "group": "日向坂46",
-          "status": "og"
-        },
-        {
-          "name": "長濱ねる",
-          "group": "櫻坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "bde2fcebe35e0938",
-      "title": "乃木坂46、15周年ライブは有明アリーナと東京ドームで全10公演！菅原咲月「来年も乃木坂46一色にします！」",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/girls2/703659.html",
-      "publishedAt": "2026-12-20T11:00:32.000Z",
-      "summary": "『乃木坂46大感謝祭2026』が12月19日、東京・日本武道館にて開催された。『乃木坂46 大感謝祭』は過去2014年、2024年に行われた、乃木坂46を応援してくれるファンへ向けての感謝の気持ちを込めたイベントの第3弾。12月16日の『6期生全国ツアー2026FINA ... The post 乃木坂46、15周年ライブは有明アリーナと東京ドームで全10公",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "菅原咲月",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "b80882da73cfd155",
-      "title": "長濱ねる、ピンクのセットアップでコーチの大阪イベントに登場！Kōki,は点灯式に参加、窪塚愛流も来場",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/fashion2/703638.html",
-      "publishedAt": "2026-12-20T10:00:02.000Z",
-      "summary": "長濱ねるが12月15日、大阪・梅田のグラングリーン大阪で行われたコーチのホリデーポップアップのオープニングイベントに来場した。ピンクのセットアップに、チャームを添えたきらめくバッグ「タビー」を合わせた。長濱は「今の自分の年齢だからこそ着たいピンクを主役にしてみました」と ... The post 長濱ねる、ピンクのセットアップでコーチの大阪イベントに登場！K",
       "groups": [
         "日向坂46",
         "櫻坂46"
@@ -1382,28 +1486,6 @@
           "name": "深川麻衣",
           "group": "乃木坂46",
           "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "d5fc0982e0e09311",
-      "title": "櫻坂46「16th Single BACKS LIVE!!」12月に2days開催、座長・小田倉麗奈が過去最高を誓う",
-      "sourceName": "Bezzy",
-      "sourceUrl": "https://bezzy.jp/feed/",
-      "articleUrl": "https://bezzy.jp/2026/10/93547/",
-      "publishedAt": "2026-10-14T12:35:00.000Z",
-      "summary": "櫻坂46が、12月15日(火)・16日(水)にぴあアリーナMMで「16th Single BACKS LIVE!!」を開催することを発表。本日22時よりチケットの先行受付をスタートさせる。 本日10月14日(水)に16thシングル『愛MUST BE』をリリースした櫻坂46は、発売を記念したYouTube生配信を実施。今作の「BACKS LIVE!!」の開催は",
-      "groups": [
-        "櫻坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "小田倉麗奈",
-          "group": "櫻坂46",
-          "status": "active"
         }
       ]
     }
