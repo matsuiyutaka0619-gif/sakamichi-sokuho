@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-22T14:13:35.439Z",
+  "updatedAt": "2026-12-22T23:13:47.511Z",
   "articles": [
+    {
+      "id": "02b611940dd3f5c3",
+      "title": "生駒里奈「写真だけは私、120点出せる」デビュー15周年、乃木坂46卒業後初写真展アピール",
+      "sourceName": "日刊スポーツ 芸能",
+      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612220001707.html",
+      "publishedAt": "2026-12-22T21:55:00.000Z",
+      "summary": "元乃木坂46で女優の生駒里奈（30）が22日、都内でグループ卒業後初の写真展「瑠璃色の向こう側」の取材会に臨んだ。デビュー15周年を記念して、夏に発売した写真集「ルリカケス」で使用したカット、未公開カットが並んだ。「写真展は『いこまちゃ…",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "生駒里奈",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "888d49e39f677839",
+      "title": "日向坂46は世代交代のその先へ 四期生・五期生の躍進とライブでの新たな挑戦、2026年に示したグループの底力",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2622031.html",
+      "publishedAt": "2026-12-22T20:50:26.000Z",
+      "summary": "一期生全員の卒業を経て、新たな体制で2026年を駆け抜けた日向坂46。四期生・五期生の躍進、ライブにおける新たな挑戦、髙橋未来虹のリーダーシップから、世代交代のその先へと進むグループの現在地を考える。",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "髙橋未来虹",
+          "group": "日向坂46",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "e15a271f3c79212b",
       "title": "日向坂46「ひなこい」が映画『ゼンブ・オブ・ワールド』とコラボ！四期生11人と旅する新ストーリーも",
@@ -20,28 +64,6 @@
           "name": "正源司陽子",
           "group": "日向坂46",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "74e6a56c22caa694",
-      "title": "中村橋之助、プロポーズすることを家族に伝えると…三田寛子の「らしい一面」を明かす",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612220002009.html",
-      "publishedAt": "2026-12-22T11:30:54.000Z",
-      "summary": "歌舞伎俳優中村橋之助（30）が22日、テレビ朝日系「徹子の部屋」（月～金曜午後1時）に、4月に結婚した元乃木坂46の能條愛未（32）と出演。プロポーズすることを家族に伝えた時のことを明かした。 家族へプロポーズをすることを伝えた時のこと…",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "能條愛未",
-          "group": "乃木坂46",
-          "status": "og"
         }
       ]
     },
@@ -218,56 +240,6 @@
           "name": "大野愛実",
           "group": "日向坂46",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "1c1ce49026a01961",
-      "title": "山下美月、スリット入りの黒ワンピに赤リップ！資生堂のホリデーパーティーで大人の装い",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/fashion2/703708.html",
-      "publishedAt": "2026-12-20T21:30:40.000Z",
-      "summary": "山下美月が12月17日、資生堂銀座本店で開催された「SHISEIDO THE STORE BEAUTY NIGHT PARTY 2026」に、長袖の黒ワンピースで来場した。胸元から首に伸びる細いストラップが、広く開いたデコルテを引き立てるデザイン。ウエストから腰にかけて ... The post 山下美月、スリット入りの黒ワンピに赤リップ！資生堂のホリデーパ",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "山下美月",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "07a22d8919b66993",
-      "title": "長濱ねる、きらめくベージュのシアードレスで銀座に登場！資生堂のホリデーパーティーに来場",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/fashion2/703703.html",
-      "publishedAt": "2026-12-20T21:00:12.000Z",
-      "summary": "長濱ねるが12月17日、資生堂銀座本店で行われた「SHISEIDO THE STORE BEAUTY NIGHT PARTY 2026」に来場し、淡いベージュのノースリーブドレス姿を披露した。すとんと落ちるシルエットのドレスには、細い糸が交差するような模様と、光を受けて ... The post 長濱ねる、きらめくベージュのシアードレスで銀座に登場！資生堂の",
-      "groups": [
-        "日向坂46",
-        "櫻坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "長濱ねる",
-          "group": "日向坂46",
-          "status": "og"
-        },
-        {
-          "name": "長濱ねる",
-          "group": "櫻坂46",
-          "status": "og"
         }
       ]
     },
@@ -524,28 +496,6 @@
           "name": "勝又春",
           "group": "櫻坂46",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "55b8dda00e4a2f7e",
-      "title": "現在6位・白石麻衣「今のままだと99％くらいクビ」 ゴチ最終戦で残り1％の可能性に懸ける「失いたくない」",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261218-5565915/",
-      "publishedAt": "2026-12-18T10:09:32.000Z",
-      "summary": "「今のままだと99％くらいクビで、残りの1％に懸けて1位を取りにいきたいと思っています」――日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SP(24日18:30～22:54)で行われるゴチ最終戦を前に、現在6位の白石麻衣が、クビ回避への決意とゴチへの愛着を語った。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "白石麻衣",
-          "group": "乃木坂46",
-          "status": "og"
         }
       ]
     },
