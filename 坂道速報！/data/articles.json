@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-23T13:57:05.174Z",
+  "updatedAt": "2026-12-23T23:07:14.832Z",
   "articles": [
+    {
+      "id": "f42a1729074fae3c",
+      "title": "乃木坂46川﨑桜「私と一緒だ！」トランペットを吹く高校生リスナーに賀喜遥香＆瀬戸口心月も全力エール！",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261223-5591824/",
+      "publishedAt": "2026-12-23T12:50:00.000Z",
+      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。12月10日（木）の放送では、遥香先生と一緒に乃木坂46の5期生・川﨑桜先生と6期生・瀬戸口心月先生が生放送教室に登場！ 本記事では、生徒（リスナー）と電話をつなぐコーナー「逆電握手会」をおこなった模様を紹",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "川﨑桜",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "瀬戸口心月",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "435fde5ad2626b09",
       "title": "「1回家に帰って…」元乃木坂46新内眞衣、多忙を極めたアイドル時代の年末年始 元日に仕事を終えると…",
@@ -318,28 +350,6 @@
         {
           "name": "潮紗理菜",
           "group": "日向坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "648b4643cd12d2ee",
-      "title": "今年結婚で注目を集めた中村橋之助・能條愛未夫妻、互いに結婚後の変化も 来春には第一子が誕生予定",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261220-5560762/",
-      "publishedAt": "2026-12-19T20:00:00.000Z",
-      "summary": "歌舞伎俳優の中村橋之助・能條愛未夫妻が、22日に放送されるテレビ朝日系トーク番組『徹子の部屋』(毎週月～金曜13:00～)に出演する。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "能條愛未",
-          "group": "乃木坂46",
           "status": "og"
         }
       ]
@@ -1465,28 +1475,6 @@
           "name": "久保史緒里",
           "group": "乃木坂46",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "40abb1246bcbeae5",
-      "title": "俳優活動10周年に迎えた「トライアンドエラー」な今。深川麻衣が忘れたくない遊び心とは",
-      "sourceName": "Bezzy",
-      "sourceUrl": "https://bezzy.jp/feed/",
-      "articleUrl": "https://bezzy.jp/2026/10/93386/",
-      "publishedAt": "2026-10-16T10:00:00.000Z",
-      "summary": "元アイドルが、元アイドルを演じる。それだけなら、そう珍しいことではないのかもしれない。けれど深川麻衣が映画『逃げろお嬢さん』で演じた鮎川舞子は、名前も、辿ってきた道も、どこか彼女自身と重なっていく。 映画は、ある事情から行方をくらませた元アイドルの舞子（深川麻衣）と、彼女を高校時代から“推して”きた男・康太（井口理）の、ちょっと不思議な逃避行の物語。乃木坂4",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "深川麻衣",
-          "group": "乃木坂46",
-          "status": "og"
         }
       ]
     }
