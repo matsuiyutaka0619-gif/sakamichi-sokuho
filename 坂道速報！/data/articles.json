@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T23:13:47.511Z",
+  "updatedAt": "2026-12-23T06:09:23.081Z",
   "articles": [
     {
-      "id": "02b611940dd3f5c3",
-      "title": "生駒里奈「写真だけは私、120点出せる」デビュー15周年、乃木坂46卒業後初写真展アピール",
+      "id": "2eea9fa9c12b1062",
+      "title": "大沢あかね「楽しすぎました」初共演の元乃木坂と韓国旅特番 チョゴリ姿「めっちゃ似合う」の声",
       "sourceName": "日刊スポーツ 芸能",
       "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612220001707.html",
-      "publishedAt": "2026-12-22T21:55:00.000Z",
-      "summary": "元乃木坂46で女優の生駒里奈（30）が22日、都内でグループ卒業後初の写真展「瑠璃色の向こう側」の取材会に臨んだ。デビュー15周年を記念して、夏に発売した写真集「ルリカケス」で使用したカット、未公開カットが並んだ。「写真展は『いこまちゃ…",
+      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612230000786.html",
+      "publishedAt": "2026-12-23T05:08:52.000Z",
+      "summary": "タレント大沢あかね（41）が23日までに、インスタグラムを更新。元乃木坂46メンバーと初共演した韓国旅番組の様子を公開した。 投稿では、テレビ愛知で12月29日午前11時から放送される旅番組「大沢あかね堀未央奈のまた違う韓国女子旅～ニュ…",
       "groups": [
         "乃木坂46"
       ],
@@ -17,30 +17,125 @@
       ],
       "memberMatches": [
         {
-          "name": "生駒里奈",
+          "name": "堀未央奈",
           "group": "乃木坂46",
           "status": "og"
         }
       ]
     },
     {
-      "id": "888d49e39f677839",
-      "title": "日向坂46は世代交代のその先へ 四期生・五期生の躍進とライブでの新たな挑戦、2026年に示したグループの底力",
-      "sourceName": "リアルサウンド 音楽",
-      "sourceUrl": "https://realsound.jp/music/feed",
-      "articleUrl": "https://realsound.jp/2026/12/post-2622031.html",
-      "publishedAt": "2026-12-22T20:50:26.000Z",
-      "summary": "一期生全員の卒業を経て、新たな体制で2026年を駆け抜けた日向坂46。四期生・五期生の躍進、ライブにおける新たな挑戦、髙橋未来虹のリーダーシップから、世代交代のその先へと進むグループの現在地を考える。",
+      "id": "67b7f26e3e670993",
+      "title": "乃木坂46・賀喜遥香、初個展「Heartrium」の新ビジュアル公開！オリジナルグッズも発表",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/girls2/703900.html",
+      "publishedAt": "2026-12-23T03:00:00.000Z",
+      "summary": "乃木坂46・賀喜遥香の初個展「Heartrium（ハートリウム）」のキービジュアル第2弾と、展覧会オリジナルグッズのラインナップが公開された。個展は2027年1月15日から2月7日まで、東京・渋谷PARCO地下1階のGALLERY X BY PARCOで開催される。イラ ... The post 乃木坂46・賀喜遥香、初個展「Heartrium」の新ビジュア",
       "groups": [
-        "日向坂46"
+        "乃木坂46"
       ],
       "statuses": [
         "active"
       ],
       "memberMatches": [
         {
-          "name": "髙橋未来虹",
-          "group": "日向坂46",
+          "name": "賀喜遥香",
+          "group": "乃木坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "a671b34741ccb83b",
+      "title": "齋藤飛鳥、上白石萌歌のラジオに初ゲスト出演！「気づけば12時間」の仲を語る",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/radio/704009.html",
+      "publishedAt": "2026-12-23T00:50:02.000Z",
+      "summary": "俳優の齋藤飛鳥が、上白石萌歌がパーソナリティを務めるラジオ番組『上白石萌歌の「今日は、ウチにいます」』に、番組初のゲストとして登場する。JFN系列のFM局では12月17日から2週にわたって順次放送される。2人が出会ったのは約1年前。上白石は初対面で「なんとなくこの人、合 ... The post 齋藤飛鳥、上白石萌歌のラジオに初ゲスト出演！「気づけば12時間",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "齋藤飛鳥",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "11f61ee40c9241aa",
+      "title": "櫻坂46・小田倉麗奈が「櫻坂TALK ABOUT」新MCに！大園玲＆田村保乃と1月から新体制",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/radio/703882.html",
+      "publishedAt": "2026-12-23T00:00:42.000Z",
+      "summary": "櫻坂46の三期生・小田倉麗奈が、TBSラジオ「TALK ABOUT」内のコーナー「櫻坂TALK ABOUT」のレギュラーMCに就任する。グループのキャプテンを務めた松田里奈の卒業に伴い、2027年1月の放送から、二期生の大園玲、田村保乃とともにコーナーを担当する。「櫻坂 ... The post 櫻坂46・小田倉麗奈が「櫻坂TALK ABOUT」新MCに！大",
+      "groups": [
+        "櫻坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "大園玲",
+          "group": "櫻坂46",
+          "status": "active"
+        },
+        {
+          "name": "小田倉麗奈",
+          "group": "櫻坂46",
+          "status": "active"
+        },
+        {
+          "name": "田村保乃",
+          "group": "櫻坂46",
+          "status": "active"
+        },
+        {
+          "name": "松田里奈",
+          "group": "櫻坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "b2fd8b725c4190d7",
+      "title": "乃木坂46、クリスマスイブに約2時間の生配信！「乃木坂工事延長中」特番のMCはモグライダー",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/girls2/704005.html",
+      "publishedAt": "2026-12-22T23:50:39.000Z",
+      "summary": "乃木坂46が出演する特番「乃木坂工事延長中 クリスマスイブだよ！歌って笑って全員集合SP」が、12月24日午後9時からLeminoプレミアムで独占生配信される。配信に先立ち、撮り下ろしのキービジュアルが公開され、芝大輔とともしげのお笑いコンビ・モグライダーがMCを務める ... The post 乃木坂46、クリスマスイブに約2時間の生配信！「乃木坂工事延長",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "b91b166ff67a0ed2",
+      "title": "乃木坂46・黒見明香、尼崎で特殊詐欺対策を呼びかけ「一人で悩まず相談を！」",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/girls2/704014.html",
+      "publishedAt": "2026-12-22T23:50:28.000Z",
+      "summary": "乃木坂46の黒見明香が12月8日、兵庫県尼崎市のあまがさきキューズモールで開かれた「特殊詐欺被害防止キャンペーン」に登壇した。警察庁特別防犯支援官として、学生防犯ボランティア「ブルーフェニックス隊」の3人とトークショーを行った。黒見は、警察官を装って送金を求める「ニセ警 ... The post 乃木坂46・黒見明香、尼崎で特殊詐欺対策を呼びかけ「一人で悩ま",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "黒見明香",
+          "group": "乃木坂46",
           "status": "active"
         }
       ]
@@ -163,28 +258,6 @@
       "articleUrl": "https://www.wws-channel.com/sns/705449.html",
       "publishedAt": "2026-12-21T12:45:46.000Z",
       "summary": "乃木坂46の元メンバーの佐藤 楓が12月22日までに自身のInstagramを更新した。佐藤楓は白のキャップとTシャツにボルドーのランニングショーツを合わせ、完走メダルを頬に寄せたショットを披露し、「ホノルルマラソン無事完走できました！初めてのフルマラソンでしたが最初の ... The post 元乃木坂46佐藤楓、初フルマラソンで6時間切り！ホノルルの海辺",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐藤楓",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "21b4119eed909d53",
-      "title": "【動画】青学アナウンス研究会・佐藤楓さん、 寺田桃花さんクリスマスハイタッチフェスタをレポート！",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/town_spot/703559.html",
-      "publishedAt": "2026-12-21T10:45:53.000Z",
-      "summary": "12月20日、東京代々木にある、国立オリンピック記念青少年総合センター大ホールにてチャリティーイベント「クリスマスハイタッチフェスタ」(HUG CHARITY CHRISTMAS LIVE)が開催されている。青山学院大学アナウンス研究会の佐藤楓さん、寺田桃花さんが会場内 ... The post 【動画】青学アナウンス研究会・佐藤楓さん、 寺田桃花さんクリス",
       "groups": [
         "乃木坂46"
       ],
