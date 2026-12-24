@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-24T14:05:55.489Z",
+  "updatedAt": "2026-12-24T23:01:24.639Z",
   "articles": [
+    {
+      "id": "32527647610dd75b",
+      "title": "元日向坂46松田好花「忘れられないクリスマスイブになった」ニッポン放送24時間特番で司会",
+      "sourceName": "日刊スポーツ 芸能",
+      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612240001973.html",
+      "publishedAt": "2026-12-24T21:55:00.000Z",
+      "summary": "テレビプロデューサー佐久間宣行氏（51）と松田好花（27）がパーソナリティーを務めるニッポン放送「第52回ラジオ・チャリティ・ミュージックソン」が24日正午、都内の同局でスタートした。目の不自由な方に「音の出る信号機」を設置するための2…",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "松田好花",
+          "group": "日向坂46",
+          "status": "og"
+        }
+      ]
+    },
     {
       "id": "40b3306c507f7ebb",
       "title": "長濱ねる、ハンサムな上下デニム姿！ほおづえつき、クールな眼差し",
@@ -31,7 +53,7 @@
     },
     {
       "id": "fdbe10dd18356e80",
-      "title": "倉科カナ、「ゴチ」卒業で白石麻衣が涙「もっともっと仲良くなれたら」 せいやも涙で謝罪",
+      "title": "倉科カナ、ゴチ卒業で白石麻衣が涙「もっともっと仲良くなれたら」 せいやも涙で謝罪",
       "sourceName": "マイナビニュース エンタメ",
       "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
       "articleUrl": "https://news.mynavi.jp/article/20261224-5597108/",
@@ -72,20 +94,6 @@
           "status": "og"
         }
       ]
-    },
-    {
-      "id": "28dcaf87ea14eea0",
-      "title": "日向坂46「８回目のひな誕祭」は来年５月に２日間開催へ 会場は恒例のあのスタジアムで",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612240002299.html",
-      "publishedAt": "2026-12-24T12:53:52.000Z",
-      "summary": "日向坂46は24日、アリーナツアー「ひなくり2026」の千秋楽公演内で、来年5月8、9日の2日間、横浜スタジアムで「8回目のひな誕祭」を開催すると発表した。 「ひな誕祭」は、日向坂46のデビューを記念して毎年開催されているメモリアルライ…",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "31a068b5666a13e1",
@@ -168,50 +176,6 @@
         },
         {
           "name": "瀬戸口心月",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "4a2131a2656b77e0",
-      "title": "日向坂46・下田衣珠季、伊豆急行と2027年春にコラボ！きっかけは「伊豆急下田駅」",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/girls2/703853.html",
-      "publishedAt": "2026-12-23T10:00:14.000Z",
-      "summary": "日向坂46の五期生・下田衣珠季が、開業65周年を迎えた伊豆急行と2027年春からコラボレーションすることが決まった。きっかけは、伊豆急行線の終着駅「伊豆急下田駅」と下田の名前が似ていること。下田本人の意見も取り入れながら、車両や駅を活用した企画を展開する予定だ。12月9 ... The post 日向坂46・下田衣珠季、伊豆急行と2027年春にコラボ！きっか",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "下田衣珠季",
-          "group": "日向坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "67b7f26e3e670993",
-      "title": "乃木坂46・賀喜遥香、初個展「Heartrium」の新ビジュアル公開！オリジナルグッズも発表",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/girls2/703900.html",
-      "publishedAt": "2026-12-23T03:00:00.000Z",
-      "summary": "乃木坂46・賀喜遥香の初個展「Heartrium（ハートリウム）」のキービジュアル第2弾と、展覧会オリジナルグッズのラインナップが公開された。個展は2027年1月15日から2月7日まで、東京・渋谷PARCO地下1階のGALLERY X BY PARCOで開催される。イラ ... The post 乃木坂46・賀喜遥香、初個展「Heartrium」の新ビジュア",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "賀喜遥香",
           "group": "乃木坂46",
           "status": "active"
         }
