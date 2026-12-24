@@ -1,14 +1,42 @@
 {
-  "updatedAt": "2026-12-24T06:16:16.847Z",
+  "updatedAt": "2026-12-24T14:05:55.489Z",
   "articles": [
     {
-      "id": "51dfb79b2aec22dd",
-      "title": "霜降り・せいや、白石麻衣との食事で“格好”にファン驚き 「なんでまいやんとのご飯で…」",
-      "sourceName": "Sirabee",
-      "sourceUrl": "https://sirabee.com/feed/",
-      "articleUrl": "https://sirabee.com/2026/12/24/20163608922/",
-      "publishedAt": "2026-12-24T03:30:00.000Z",
-      "summary": "お笑いコンビ・霜降り明星のせいやが23日夜、自身の公式YouTube『霜降り明星せいやのイニミニチャンネル』を更新。乃木坂46の元メンバー・白石麻衣との食事に着てきた“服”とは。 【今回の動画】ファンも「何で」驚き ■前…",
+      "id": "40b3306c507f7ebb",
+      "title": "長濱ねる、ハンサムな上下デニム姿！ほおづえつき、クールな眼差し",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/sns/705468.html",
+      "publishedAt": "2026-12-24T13:45:40.000Z",
+      "summary": "タレントの長濱ねるが12月22日までに自身のInstagramを更新した。長濱ねるはゆったりとしたデニムジャケットにワイドデニムを合わせ、黒のチェーンバッグと厚底シューズを添えたハンサムなコーデを披露し、「StellaMcCartneyのアイコンバッグ、ファラベラがこの ... The post 長濱ねる、ハンサムな上下デニム姿！ほおづえつき、クールな眼差し",
+      "groups": [
+        "日向坂46",
+        "櫻坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "長濱ねる",
+          "group": "日向坂46",
+          "status": "og"
+        },
+        {
+          "name": "長濱ねる",
+          "group": "櫻坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "fdbe10dd18356e80",
+      "title": "倉科カナ、「ゴチ」卒業で白石麻衣が涙「もっともっと仲良くなれたら」 せいやも涙で謝罪",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261224-5597108/",
+      "publishedAt": "2026-12-24T13:45:18.000Z",
+      "summary": "俳優の倉科カナが、24日に放送された日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半スペシャル(18:30～22:54)で、人気企画「グルメチキンレース ゴチになります!」をクビになり、1年間をともに過ごしたメンバーたちに別れの言葉を贈った。",
       "groups": [
         "乃木坂46"
       ],
@@ -24,13 +52,49 @@
       ]
     },
     {
-      "id": "f42a1729074fae3c",
-      "title": "乃木坂46川﨑桜「私と一緒だ！」トランペットを吹く高校生リスナーに賀喜遥香＆瀬戸口心月も全力エール！",
+      "id": "d4db01848d1820f6",
+      "title": "白石麻衣、ゴチ「99％くらいクビ」から奇跡の逆転残留! わずか100円差で71万円超を大精算",
       "sourceName": "マイナビニュース エンタメ",
       "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261223-5591824/",
-      "publishedAt": "2026-12-23T12:50:00.000Z",
-      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。12月10日（木）の放送では、遥香先生と一緒に乃木坂46の5期生・川﨑桜先生と6期生・瀬戸口心月先生が生放送教室に登場！ 本記事では、生徒（リスナー）と電話をつなぐコーナー「逆電握手会」をおこなった模様を紹",
+      "articleUrl": "https://news.mynavi.jp/article/20261224-5597089/",
+      "publishedAt": "2026-12-24T13:39:46.000Z",
+      "summary": "俳優の白石麻衣が、24日に放送された日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半スペシャル(18:30～22:54)で、人気企画「グルメチキンレース ゴチになります!27」の最終戦で1位を獲得。年間自腹総額71万2,880円を大精算し、逆転残留を決めた。",
+      "groups": [
+        "乃木坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "白石麻衣",
+          "group": "乃木坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "28dcaf87ea14eea0",
+      "title": "日向坂46「８回目のひな誕祭」は来年５月に２日間開催へ 会場は恒例のあのスタジアムで",
+      "sourceName": "日刊スポーツ 芸能",
+      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612240002299.html",
+      "publishedAt": "2026-12-24T12:53:52.000Z",
+      "summary": "日向坂46は24日、アリーナツアー「ひなくり2026」の千秋楽公演内で、来年5月8、9日の2日間、横浜スタジアムで「8回目のひな誕祭」を開催すると発表した。 「ひな誕祭」は、日向坂46のデビューを記念して毎年開催されているメモリアルライ…",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "31a068b5666a13e1",
+      "title": "「“遥香さん”から始めてみない？」乃木坂46賀喜遥香の提案に川﨑桜＆瀬戸口心月が大喜び！川﨑の“新たな呼び名”も誕生!?",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261224-5597164/",
+      "publishedAt": "2026-12-24T12:50:00.000Z",
+      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。12月17日（木）の放送では、前回に引き続き、乃木坂46の5期生・川﨑桜先生と6期生・瀬戸口心月先生がゲストで登場！ 生徒（リスナー）と電話をつなぐコーナー「逆電握手会」をおこないました。",
       "groups": [
         "乃木坂46"
       ],
@@ -56,24 +120,56 @@
       ]
     },
     {
-      "id": "435fde5ad2626b09",
-      "title": "「1回家に帰って…」元乃木坂46新内眞衣、多忙を極めたアイドル時代の年末年始 元日に仕事を終えると…",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261223-5585721/",
-      "publishedAt": "2026-12-23T12:00:00.000Z",
-      "summary": "年末年始は連日の音楽番組出演などで多忙を極めていたものの、当時のことを「毎日パーティーしていた思い出」と振り返る元乃木坂46の新内眞衣。ニッポン放送のポッドキャスト番組『新内眞衣のまいどあり』(毎週火曜17:00頃配信)の第125回で、アイドル時代の年末年始の過ごし方を明かした。",
+      "id": "b1e3da731227a8a1",
+      "title": "日向坂46、＜8回目のひな誕祭＞横浜スタジアム2DAYS決定",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1112155",
+      "publishedAt": "2026-12-24T12:24:26.000Z",
+      "summary": "日向坂46が、2027年5月8日(土)・9日(日)に神奈川県・横浜スタジアムにて「8回目のひな誕祭」を2日間にわたり開催することが決定した。 これは、12月24日(木)に愛知県・クロコくんホール（日本ガイシホール）にて行われた＜日向坂46 ARENA TOUR「ひなくり2026」＞の千秋楽公演にて発表されたもの。 ＜ひな誕祭＞は、日向坂46のデビューを記念し",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "大野愛実",
+          "group": "日向坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "f42a1729074fae3c",
+      "title": "乃木坂46川﨑桜「私と一緒だ！」トランペットを吹く高校生リスナーに賀喜遥香＆瀬戸口心月も全力エール！",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
+      "articleUrl": "https://news.mynavi.jp/article/20261223-5591824/",
+      "publishedAt": "2026-12-23T12:50:00.000Z",
+      "summary": "乃木坂46の賀喜遥香がパーソナリティを務めるTOKYO FMのラジオ番組「SCHOOL OF LOCK! 乃木坂LOCKS!」（毎週木曜23:08頃～）。12月10日（木）の放送では、遥香先生と一緒に乃木坂46の5期生・川﨑桜先生と6期生・瀬戸口心月先生が生放送教室に登場！ 本記事では、生徒（リスナー）と電話をつなぐコーナー「逆電握手会」をおこなった模様を紹",
       "groups": [
         "乃木坂46"
       ],
       "statuses": [
-        "og"
+        "active"
       ],
       "memberMatches": [
         {
-          "name": "新内眞衣",
+          "name": "賀喜遥香",
           "group": "乃木坂46",
-          "status": "og"
+          "status": "active"
+        },
+        {
+          "name": "川﨑桜",
+          "group": "乃木坂46",
+          "status": "active"
+        },
+        {
+          "name": "瀬戸口心月",
+          "group": "乃木坂46",
+          "status": "active"
         }
       ]
     },
@@ -117,123 +213,6 @@
         {
           "name": "賀喜遥香",
           "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "a671b34741ccb83b",
-      "title": "齋藤飛鳥、上白石萌歌のラジオに初ゲスト出演！「気づけば12時間」の仲を語る",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/radio/704009.html",
-      "publishedAt": "2026-12-23T00:50:02.000Z",
-      "summary": "俳優の齋藤飛鳥が、上白石萌歌がパーソナリティを務めるラジオ番組『上白石萌歌の「今日は、ウチにいます」』に、番組初のゲストとして登場する。JFN系列のFM局では12月17日から2週にわたって順次放送される。2人が出会ったのは約1年前。上白石は初対面で「なんとなくこの人、合 ... The post 齋藤飛鳥、上白石萌歌のラジオに初ゲスト出演！「気づけば12時間",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "齋藤飛鳥",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "11f61ee40c9241aa",
-      "title": "櫻坂46・小田倉麗奈が「櫻坂TALK ABOUT」新MCに！大園玲＆田村保乃と1月から新体制",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/radio/703882.html",
-      "publishedAt": "2026-12-23T00:00:42.000Z",
-      "summary": "櫻坂46の三期生・小田倉麗奈が、TBSラジオ「TALK ABOUT」内のコーナー「櫻坂TALK ABOUT」のレギュラーMCに就任する。グループのキャプテンを務めた松田里奈の卒業に伴い、2027年1月の放送から、二期生の大園玲、田村保乃とともにコーナーを担当する。「櫻坂 ... The post 櫻坂46・小田倉麗奈が「櫻坂TALK ABOUT」新MCに！大",
-      "groups": [
-        "櫻坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "大園玲",
-          "group": "櫻坂46",
-          "status": "active"
-        },
-        {
-          "name": "小田倉麗奈",
-          "group": "櫻坂46",
-          "status": "active"
-        },
-        {
-          "name": "田村保乃",
-          "group": "櫻坂46",
-          "status": "active"
-        },
-        {
-          "name": "松田里奈",
-          "group": "櫻坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "b2fd8b725c4190d7",
-      "title": "乃木坂46、クリスマスイブに約2時間の生配信！「乃木坂工事延長中」特番のMCはモグライダー",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/girls2/704005.html",
-      "publishedAt": "2026-12-22T23:50:39.000Z",
-      "summary": "乃木坂46が出演する特番「乃木坂工事延長中 クリスマスイブだよ！歌って笑って全員集合SP」が、12月24日午後9時からLeminoプレミアムで独占生配信される。配信に先立ち、撮り下ろしのキービジュアルが公開され、芝大輔とともしげのお笑いコンビ・モグライダーがMCを務める ... The post 乃木坂46、クリスマスイブに約2時間の生配信！「乃木坂工事延長",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "b91b166ff67a0ed2",
-      "title": "乃木坂46・黒見明香、尼崎で特殊詐欺対策を呼びかけ「一人で悩まず相談を！」",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/girls2/704014.html",
-      "publishedAt": "2026-12-22T23:50:28.000Z",
-      "summary": "乃木坂46の黒見明香が12月8日、兵庫県尼崎市のあまがさきキューズモールで開かれた「特殊詐欺被害防止キャンペーン」に登壇した。警察庁特別防犯支援官として、学生防犯ボランティア「ブルーフェニックス隊」の3人とトークショーを行った。黒見は、警察官を装って送金を求める「ニセ警 ... The post 乃木坂46・黒見明香、尼崎で特殊詐欺対策を呼びかけ「一人で悩ま",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "黒見明香",
-          "group": "乃木坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "e15a271f3c79212b",
-      "title": "日向坂46「ひなこい」が映画『ゼンブ・オブ・ワールド』とコラボ！四期生11人と旅する新ストーリーも",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/girls2/704020.html",
-      "publishedAt": "2026-12-22T12:50:05.000Z",
-      "summary": "日向坂46の公式ゲームアプリ「ひなこい」と、2027年2月26日公開の映画『ゼンブ・オブ・ワールド』のコラボが決定した。正源司陽子が主演し、日向坂46四期生11人が出演する同作は、2024年公開の『ゼンブ・オブ・トーキョー』の続編。ゲームでは映画の公開前と公開後に、それ ... The post 日向坂46「ひなこい」が映画『ゼンブ・オブ・ワールド』とコラボ",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "正源司陽子",
-          "group": "日向坂46",
           "status": "active"
         }
       ]
@@ -301,28 +280,6 @@
           "name": "清宮レイ",
           "group": "乃木坂46",
           "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "3467393ba90da445",
-      "title": "乃木坂46川崎桜、10年間のフィギュア経験がアイドル活動の原点に 骨折でライブに立てず気づいた“表現の力”「こんなに人に力を与えることができる存在なんだ」",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261221-5579755/",
-      "publishedAt": "2026-12-21T09:00:00.000Z",
-      "summary": "約10年間にわたってフィギュアスケートに打ち込み、フジテレビ系フィギュアスケートのスペシャルサポーターも務める乃木坂46の川崎桜(※崎は「立つ崎」)。25日に開幕する『全日本フィギュアスケート選手権』を盛り上げる4夜連続のミニドラマ『フレンチ オン アイス～聖夜のLevel4～』(21日～24日24:15～24:25 ※関東地区ほか)では、個性豊かなシェフた",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "川﨑桜",
-          "group": "乃木坂46",
-          "status": "active"
         }
       ]
     },
