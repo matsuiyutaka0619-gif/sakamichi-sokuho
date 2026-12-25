@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-25T14:03:17.518Z",
+  "updatedAt": "2026-12-25T23:00:52.394Z",
   "articles": [
+    {
+      "id": "08f2108d6c37c53d",
+      "title": "日向坂46、4年ぶりの「ひなくり」を完走！クリスマスイブの千秋楽を「ハッピーオーラ」で締めくくる",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/girls2/706196.html",
+      "publishedAt": "2026-12-25T23:00:28.000Z",
+      "summary": "日向坂46が12月24日、愛知・クロコくんホール（日本ガイシホール）でアリーナツアー「ひなくり2026」の千秋楽を迎えた。クリスマスライブ「ひなくり」の開催は4年ぶり。今回は兵庫、東京、愛知の3都市を巡り、クリスマスイブの最終公演ではダブルアンコールを含む全19曲を披露 ... The post 日向坂46、4年ぶりの「ひなくり」を完走！クリスマスイブの千秋",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
     {
       "id": "b977be8307449f56",
       "title": "乃木坂46賀喜遥香「セカオワさん、セカオワさん、ちいかわ…」今年一番聴いたアーティストを明かす",
@@ -70,28 +84,6 @@
           "name": "潮紗理菜",
           "group": "日向坂46",
           "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "6d30c2c0e82692b3",
-      "title": "久保史緒里、突然の大喜利に大パニック「ボケずに生きてきました」会場和ませる",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612250001944.html",
-      "publishedAt": "2026-12-25T11:20:00.000Z",
-      "summary": "元乃木坂46久保史緒里（25）が25日、都内で映画「巨頭オ」（近藤亮太監督）公開初日舞台あいさつに登壇した。 2006年にインターネット掲示板のオカルト板に投稿された、数行の体験談の投稿から広がった都市伝説・怪談がベースの作品。本作がホ…",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "久保史緒里",
-          "group": "乃木坂46",
-          "status": "active"
         }
       ]
     },
@@ -279,8 +271,8 @@
     {
       "id": "fdbe10dd18356e80",
       "title": "倉科カナ、ゴチ卒業で白石麻衣が涙「もっともっと仲良くなれたら」 せいやも涙で謝罪",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261224-5597108/",
       "publishedAt": "2026-12-24T13:45:18.000Z",
       "summary": "俳優の倉科カナが、24日に放送された日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半スペシャル(18:30～22:54)で、人気企画「グルメチキンレース ゴチになります!」をクビになり、1年間をともに過ごしたメンバーたちに別れの言葉を贈った。",
@@ -301,8 +293,8 @@
     {
       "id": "d4db01848d1820f6",
       "title": "白石麻衣、ゴチ「99％くらいクビ」から奇跡の逆転残留! わずか100円差で71万円超を大精算",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261224-5597089/",
       "publishedAt": "2026-12-24T13:39:46.000Z",
       "summary": "俳優の白石麻衣が、24日に放送された日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半スペシャル(18:30～22:54)で、人気企画「グルメチキンレース ゴチになります!27」の最終戦で1位を獲得。年間自腹総額71万2,880円を大精算し、逆転残留を決めた。",
