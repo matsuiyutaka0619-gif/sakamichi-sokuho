@@ -1,14 +1,107 @@
 {
-  "updatedAt": "2026-12-24T23:01:24.639Z",
+  "updatedAt": "2026-12-25T06:16:13.835Z",
   "articles": [
     {
-      "id": "32527647610dd75b",
-      "title": "元日向坂46松田好花「忘れられないクリスマスイブになった」ニッポン放送24時間特番で司会",
+      "id": "c74a1b8c279ac8e6",
+      "title": "元日向坂46松田好花「感無量です！成長できた24時間」ニッポン放送チャリティ特番を涙で完走",
       "sourceName": "日刊スポーツ 芸能",
       "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612240001973.html",
-      "publishedAt": "2026-12-24T21:55:00.000Z",
-      "summary": "テレビプロデューサー佐久間宣行氏（51）と松田好花（27）がパーソナリティーを務めるニッポン放送「第52回ラジオ・チャリティ・ミュージックソン」が24日正午、都内の同局でスタートした。目の不自由な方に「音の出る信号機」を設置するための2…",
+      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612250000814.html",
+      "publishedAt": "2026-12-25T05:41:35.000Z",
+      "summary": "佐久間宣行プロデューサー、元日向坂46の松田好花がパーソナリティーを務めるニッポン放送「第52回ラジオ・チャリティ・ミュージックソン」が25日正午、終了した。松田は、24時間の放送を涙で完走した。 目の不自由な方に「音の出る信号機」を設…",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "松田好花",
+          "group": "日向坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "7a9fdc87dbd52ec1",
+      "title": "佐久間宣行 ミュージックソン24時間で松田好花が“頼もしい相棒”へ成長！完走後会見",
+      "sourceName": "Edge Line",
+      "sourceUrl": "https://www.edgeline-tokyo.com/feed",
+      "articleUrl": "https://www.edgeline-tokyo.com/society/210424",
+      "publishedAt": "2026-12-25T05:20:34.000Z",
+      "summary": "テレビプロデューサーでタレント・佐久間宣行、タレント・松田好花が12月25日に東京・有楽町のニッポン放送イマジンスタジオで『第52回 ラジオ・チャリティ・ミュージックソン』完走記者会見を開催した。 &nbs...",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "松田好花",
+          "group": "日向坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "80c3f5cee1e1c7ad",
+      "title": "ミュージックソン無事完走で松田好花涙 佐久間宣行プログラム通し「一緒に楽しむことができる」",
+      "sourceName": "Edge Line",
+      "sourceUrl": "https://www.edgeline-tokyo.com/feed",
+      "articleUrl": "https://www.edgeline-tokyo.com/society/210414",
+      "publishedAt": "2026-12-25T04:04:02.000Z",
+      "summary": "テレビプロデューサーでタレント・佐久間宣行、タレント・松田好花が12月25日に東京・有楽町のニッポン放送イマジンスタジオで『第52回 ラジオ・チャリティ・ミュージックソン』を完走した。 目の不...",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "og"
+      ],
+      "memberMatches": [
+        {
+          "name": "松田好花",
+          "group": "日向坂46",
+          "status": "og"
+        }
+      ]
+    },
+    {
+      "id": "087cb14820fe98bf",
+      "title": "日向坂46新シングルの収録内容解禁、カップリングに四期生映画の劇中アイドルオリジナル曲も",
+      "sourceName": "Bezzy",
+      "sourceUrl": "https://bezzy.jp/feed/",
+      "articleUrl": "https://bezzy.jp/2026/12/97744/",
+      "publishedAt": "2026-12-25T04:00:00.000Z",
+      "summary": "日向坂46が2027年1月20日(水)に発売する19thシングル『アーカイブ』の収録内容が発表された。 表題曲「アーカイブ」は、五期生の大野愛実が自身二度目のセンターを務める楽曲で、2027年1月2日(土)に先行配信されることが先日発表。全形態共通のカップリング曲には、ひなた坂46（日向坂46のアンダーメンバーの呼称）メンバーによる「唇を嚙んだこと」が収録さ",
+      "groups": [
+        "日向坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "石塚瑶季",
+          "group": "日向坂46",
+          "status": "active"
+        },
+        {
+          "name": "大野愛実",
+          "group": "日向坂46",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "b880e453d70170d6",
+      "title": "松田好花、特別支援学校児童の合唱に涙目 萩本欽一からの進言にも感謝「私自身もすごく成長できた」",
+      "sourceName": "ENCOUNT",
+      "sourceUrl": "https://encount.press/feed/",
+      "articleUrl": "https://encount.press/archives/1122629/",
+      "publishedAt": "2026-12-25T03:32:48.000Z",
+      "summary": "テレビプロデューサーの佐久間宣行氏、元日向坂46でタレントの松田好花が25日、都内で行われたニッポン放送「第52回 ラジオ・チャリティ・ミュージックソン」番組エンディング～24時間完走記者会見に出席した。第52回となる同 […]",
       "groups": [
         "日向坂46"
       ],
@@ -128,28 +221,6 @@
       ]
     },
     {
-      "id": "b1e3da731227a8a1",
-      "title": "日向坂46、＜8回目のひな誕祭＞横浜スタジアム2DAYS決定",
-      "sourceName": "BARKS",
-      "sourceUrl": "https://www.barks.jp/feed/",
-      "articleUrl": "https://barks.jp/news/1112155",
-      "publishedAt": "2026-12-24T12:24:26.000Z",
-      "summary": "日向坂46が、2027年5月8日(土)・9日(日)に神奈川県・横浜スタジアムにて「8回目のひな誕祭」を2日間にわたり開催することが決定した。 これは、12月24日(木)に愛知県・クロコくんホール（日本ガイシホール）にて行われた＜日向坂46 ARENA TOUR「ひなくり2026」＞の千秋楽公演にて発表されたもの。 ＜ひな誕祭＞は、日向坂46のデビューを記念し",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "大野愛実",
-          "group": "日向坂46",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "f42a1729074fae3c",
       "title": "乃木坂46川﨑桜「私と一緒だ！」トランペットを吹く高校生リスナーに賀喜遥香＆瀬戸口心月も全力エール！",
       "sourceName": "マイナビニュース 芸能",
@@ -178,50 +249,6 @@
           "name": "瀬戸口心月",
           "group": "乃木坂46",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "3454342da599f78e",
-      "title": "矢部浩之「ひどいもんですよ」ゴチ最終戦直前、増田貴久＆白石麻衣からまさかのお願い「負けてもらえませんか?」",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261222-5585906/",
-      "publishedAt": "2026-12-22T10:11:53.000Z",
-      "summary": "「なんか正論言うてくるんですよね」――ナインティナインの矢部浩之が、日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SP(24日18:30～)で放送される「ゴチになります!27」の最終戦を前に、増田貴久と白石麻衣から受けたまさかのお願いを明かした。",
-      "groups": [
-        "乃木坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "白石麻衣",
-          "group": "乃木坂46",
-          "status": "og"
-        }
-      ]
-    },
-    {
-      "id": "6f0fa816ab604a58",
-      "title": "莉子、矢吹奈子、香音、丹生明里ら8人が“沼恋”の主人公に 『私はヒロインになれない』ドラマ化",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261222-5581893/",
-      "publishedAt": "2026-12-22T03:00:00.000Z",
-      "summary": "莉子、矢吹奈子、香音、星野奈緒、水戸由菜、丹生明里、奈月セナ、帆純まひろが、フジテレビの動画配信サービス・FODのオリジナルドラマ『私はヒロインになれない』(2027年2月14日20:00～独占配信、全8話)で、それぞれ主人公を演じる。",
-      "groups": [
-        "日向坂46"
-      ],
-      "statuses": [
-        "og"
-      ],
-      "memberMatches": [
-        {
-          "name": "丹生明里",
-          "group": "日向坂46",
-          "status": "og"
         }
       ]
     },
