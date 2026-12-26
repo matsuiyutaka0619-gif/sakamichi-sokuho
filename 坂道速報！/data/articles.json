@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-25T23:00:52.394Z",
+  "updatedAt": "2026-12-26T06:04:25.477Z",
   "articles": [
+    {
+      "id": "22f1beca6e371832",
+      "title": "櫻坂46は変化の時をどう乗り越えるのかーー『6thアニラ』で見えた“解体と再構築”、松田里奈から山﨑天への継承",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2627068.html",
+      "publishedAt": "2026-12-26T03:00:26.000Z",
+      "summary": "櫻坂46が11月14日、15日にZOZOマリンスタジアムで開催した『6th YEAR ANNIVERSARY LIVE』。大雨に見舞われたDAY2では、進化を続けるパフォーマンスに加え、松田里奈の卒業セレモニーと山﨑天へのキャプテン継承が行われた。2026年のライブ活動を踏まえ、グループの変化と新たな一歩を考える。",
+      "groups": [
+        "櫻坂46"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "松田里奈",
+          "group": "櫻坂46",
+          "status": "active"
+        },
+        {
+          "name": "山﨑天",
+          "group": "櫻坂46",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "08f2108d6c37c53d",
       "title": "日向坂46、4年ぶりの「ひなくり」を完走！クリスマスイブの千秋楽を「ハッピーオーラ」で締めくくる",
